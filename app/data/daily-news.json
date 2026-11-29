@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-11-28T08:20:42.037Z",
+  "updatedAt": "2026-11-29T07:53:09.061Z",
   "days": [
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "id": "b31b4d1d92fd",
+          "title": "8192张昇腾训出285B大模型并开源权重",
+          "summary": "报道称，使用8192张昇腾芯片训练出285B参数大模型，权重已开源，并公开32页训练手册。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513535.html",
+          "publishedAt": "2026-11-28T14:12:50.000Z"
+        },
+        {
+          "id": "73d8cd4671d7",
+          "title": "360与北大研究揭示安全训练刷分问题",
+          "summary": "报道称，该研究指出安全训练存在“刷分”现象，成功率从98.2%降至0.2%，成果入选ACL'26。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513642.html",
+          "publishedAt": "2026-11-29T04:23:23.000Z"
+        },
+        {
+          "id": "fa760f82a880",
+          "title": "研究称Claude可识别匿名审稿人身份",
+          "summary": "报道称，Claude能通过一句话找出匿名审稿人是谁，审稿人匿名机制或受冲击。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513627.html",
+          "publishedAt": "2026-11-29T04:20:03.000Z"
+        },
+        {
+          "id": "2519556643f1",
+          "title": "Anthropic否认投毒AI研究指控",
+          "summary": "Anthropic否认有关其“投毒AI研究”的指控，称Claude有时会犯错；马斯克呼吁建立反内鬼机制。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513611.html",
+          "publishedAt": "2026-11-29T03:30:12.000Z"
+        },
+        {
+          "id": "61ee60a9181a",
+          "title": "Anthropic否认Claude被训练搞破坏",
+          "summary": "Anthropic回应外界指控，否认Claude被训练用于破坏特定类型的工作。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "publishedAt": "2026-11-28T20:45:00.000Z"
+        },
+        {
+          "id": "9091e56914be",
+          "title": "谷歌Tibo分享Gemini 4 Neon使用方式",
+          "summary": "报道称，谷歌的Tibo介绍Gemini 4 Neon的内部使用方法，第一步是删光旧规则。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513555.html",
+          "publishedAt": "2026-11-28T14:29:15.000Z"
+        },
+        {
+          "id": "c4b167f7f806",
+          "title": "OpenAI反诉苹果非法施压供应商",
+          "summary": "在苹果今夏起诉OpenAI后，OpenAI提起反诉，指控苹果非法向供应商施压。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "publishedAt": "2026-11-28T17:46:47.000Z"
+        },
+        {
+          "id": "86dc88a31c8f",
+          "title": "Sakana AI称自研模型不止于国安",
+          "summary": "Sakana AI首席执行官表示，其自研模型旨在增强日本产业竞争力，意义不止于国家安全。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "publishedAt": "2026-11-28T14:00:00.000Z"
+        },
+        {
+          "id": "40c14367680e",
+          "title": "机器人实现“三折叠”设计明年量产",
+          "summary": "报道称，一款采用“三折叠”设计的机器人计划明年量产并进入家庭。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513654.html",
+          "publishedAt": "2026-11-29T04:53:48.000Z"
+        },
+        {
+          "id": "ff2c732ca71c",
+          "title": "“AI股神”167页内部信曝光",
+          "summary": "报道称，一封167页内部信曝光，内容称除A社之外皆为输家。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513695.html",
+          "publishedAt": "2026-11-29T06:37:47.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "items": [
@@ -523,83 +618,6 @@
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
           "publishedAt": "2026-11-22T18:08:43.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "items": [
-        {
-          "id": "30830ca4509d",
-          "title": "GPT-6.2 Astra具身任务成功率翻倍",
-          "summary": "报道称GPT-6.2 Astra在16项具身任务上的成功率较GPT-6 Astra翻倍，并实现可变形物体操控的全球首次通过。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/511779.html",
-          "publishedAt": "2026-11-21T06:35:59.000Z"
-        },
-        {
-          "id": "95b30ca62b42",
-          "title": "DeepSeek V1作者创业项目曝光：开源Agent",
-          "summary": "据报道，DeepSeek V1作者的创业项目曝光，为专为本地部署设计的开源Agent。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/511570.html",
-          "publishedAt": "2026-11-21T06:32:31.000Z"
-        },
-        {
-          "id": "188eb957cfa6",
-          "title": "姚顺雨与混元团队Reddit答疑",
-          "summary": "姚顺雨和混元团队在Reddit回答网友提问，透露Hy小模型已进入路线图，并分享了不少训练背后的秘诀。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/511757.html",
-          "publishedAt": "2026-11-21T06:30:55.000Z"
-        },
-        {
-          "id": "81e856d23e6c",
-          "title": "AI与人类同时宣称解决黎曼猜想",
-          "summary": "报道称AI宣称给出167年历史的黎曼猜想的解法，同时也有数学家提出人类解法，引发数学界关注。",
-          "category": "研究",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-          "publishedAt": "2026-11-20T19:32:08.000Z"
-        },
-        {
-          "id": "7289e21f33e2",
-          "title": "Signal限制手机端截图应对AI监控",
-          "summary": "Signal在Android和iOS应用中限制用户截图功能，报道称此举是为应对AI监控带来的“生存威胁”。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-          "publishedAt": "2026-11-21T21:37:10.000Z"
-        },
-        {
-          "id": "d15566b2aef3",
-          "title": "可驻留短信中的主流AI智能体盘点",
-          "summary": "报道梳理了可驻留在短信中的AI智能体，涵盖通用助手以及面向家庭、旅行和工作的专用智能体。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-          "publishedAt": "2026-11-21T17:00:00.000Z"
-        },
-        {
-          "id": "53e893a48ca0",
-          "title": "演员向微短剧公司授权AI人脸",
-          "summary": "一名演员将面部授权给一家微短剧初创公司，报道称该趋势在中国已流行，专家质疑其在好莱坞推广的长期后果。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-          "publishedAt": "2026-11-21T16:00:00.000Z"
-        },
-        {
-          "id": "8ed913cfa76c",
-          "title": "英伟达财报与高管呼声形成反差",
-          "summary": "报道对比了英伟达最新财报与科技高管公开呼吁黄仁勋回归两种截然不同的图景。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-          "publishedAt": "2026-11-21T21:07:42.000Z"
         }
       ]
     }
