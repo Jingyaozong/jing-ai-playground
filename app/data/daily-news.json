@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-11-30T08:55:25.647Z",
+  "updatedAt": "2026-12-01T16:33:36.899Z",
   "days": [
+    {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "id": "c24804afa1a1",
+          "title": "阶跃发布旗舰模型Step 5",
+          "summary": "阶跃发布全新旗舰模型Step 5，官方称其为1T以下全球第一，并称可用更少Token实现更强智能，还展示了生成宣传片的能力。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514193.html",
+          "publishedAt": "2026-12-01T09:39:13.000Z"
+        },
+        {
+          "id": "1f023697b399",
+          "title": "百度开源0.5B视觉模型",
+          "summary": "百度开源新模型，报道称将GPT-6.2级视觉能力放进0.5B参数模型，可重绘梗图、论文和CAD工程图，并能拆开修改。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514133.html",
+          "publishedAt": "2026-12-01T09:25:58.000Z"
+        },
+        {
+          "id": "53520e50dc23",
+          "title": "Claude内部模型发表密码学论文",
+          "summary": "报道称Claude内部模型连发4篇密码学论文，385个定理全部通过Lean验证，研究瞄准后量子密码而非RSA/ECC问题。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514115.html",
+          "publishedAt": "2026-12-01T04:01:15.000Z"
+        },
+        {
+          "id": "1b51d121d5cc",
+          "title": "Anthropic公布密码学新突破",
+          "summary": "Anthropic公布一类密码学的新突破，称可能影响抗量子计算攻击的算法设计，报道认为结果对业界而言算是好消息。",
+          "category": "研究",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "publishedAt": "2026-12-01T10:25:16.000Z"
+        },
+        {
+          "id": "4b2fcdb760ef",
+          "title": "英伟达推出模型风险评测套件",
+          "summary": "英伟达发布Model Risk Bench套件，基于与微软的合作及生态贡献，帮助开发者和企业评估模型风险并检验缓解措施。",
+          "category": "产品",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+          "publishedAt": "2026-12-01T10:00:04.000Z"
+        },
+        {
+          "id": "d8378069e669",
+          "title": "OpenAI呼应放缓AI呼吁",
+          "summary": "在Anthropic的Dario Amodei提出为AI发展立法的数小时后，OpenAI的Sam Altman和Greg Brockman呼吁限制超级智能，但未提出政府角色或执行方式。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "publishedAt": "2026-11-30T21:17:40.000Z"
+        },
+        {
+          "id": "0036f12a16a4",
+          "title": "OpenAI模型破解历史谜题",
+          "summary": "报道称OpenAI最新模型找出了1808年匿名素描本背后的法国贵族身份，并认为这对未来具有警示意义。",
+          "category": "研究",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "publishedAt": "2026-11-30T20:09:28.000Z"
+        },
+        {
+          "id": "b991b765853a",
+          "title": "AI驱动化学发现新反应",
+          "summary": "谷歌与Molecule.one用AI发现一个具商业价值的化学反应，报道称这显示自动化实验室在药物和材料领域的潜力。",
+          "category": "研究",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "publishedAt": "2026-11-30T17:00:00.000Z"
+        },
+        {
+          "id": "b9f0248a9b5b",
+          "title": "AI攻克数学头号难题之后",
+          "summary": "报道围绕AI帮助破解数学头号难题展开讨论，菲尔兹奖得主Timothy Gowers在英国议会一场会议上谈及此事。",
+          "category": "研究",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+          "publishedAt": "2026-11-30T18:19:07.000Z"
+        },
+        {
+          "id": "a0301e558374",
+          "title": "英伟达用5G信号感知物理世界",
+          "summary": "英伟达发布开源项目Aerial Sense，可从5G及未来6G信号中提取信息，无需专用雷达硬件即可检测、跟踪和定位物体。",
+          "category": "产品",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+          "publishedAt": "2026-12-01T10:00:52.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "items": [
@@ -550,101 +645,6 @@
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
           "publishedAt": "2026-11-24T18:02:59.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "items": [
-        {
-          "id": "829cd3863a0f",
-          "title": "文心5.5 Flash Preview开源 采用Apache 2.0",
-          "summary": "百度文心5.5 Flash Preview正式开源，采用Apache 2.0协议。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/512354.html",
-          "publishedAt": "2026-11-24T06:22:28.000Z"
-        },
-        {
-          "id": "a72cc3aa1f3d",
-          "title": "Anthropic推出Claude Ship 让智能体审代码",
-          "summary": "Anthropic发布开发者工具Claude Ship，让AI智能体负责代码变更的审查、修复与批准，以应对AI生成代码增多带来的瓶颈。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-          "publishedAt": "2026-11-23T22:05:50.000Z"
-        },
-        {
-          "id": "50419d3a895f",
-          "title": "谷歌搜索AI模式可接入Drive与Wallet",
-          "summary": "谷歌将AI模式中的Personal Intelligence扩展至Drive、Wallet和Gemini应用，利用生态内用户数据提供更个性化回答。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-          "publishedAt": "2026-11-23T19:14:46.000Z"
-        },
-        {
-          "id": "9e07b8c2cf04",
-          "title": "亚马逊75亿美元收购Decart AI优化技术",
-          "summary": "报道称亚马逊以约75亿美元收购Decart的AI优化技术与研究团队，同时为销售Trainium芯片做准备。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-          "publishedAt": "2026-11-23T17:14:23.000Z"
-        },
-        {
-          "id": "56a5abfd395e",
-          "title": "辛米尔提出端侧超节点 端侧AI效率增270%",
-          "summary": "辛米尔提出业界首个“端侧超节点”方案，让端侧AI协同计算，称效率提升270%且无需更换芯片或模型。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/512362.html",
-          "publishedAt": "2026-11-24T06:35:06.000Z"
-        },
-        {
-          "id": "0fd6404dba59",
-          "title": "蚂蚁OceanBase发布湖库一体AI数据平台",
-          "summary": "蚂蚁OceanBase推出湖库一体AI数据平台OceanLake，并宣布核心引擎向全球开源。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/512330.html",
-          "publishedAt": "2026-11-24T03:30:46.000Z"
-        },
-        {
-          "id": "7c1b7fa479f1",
-          "title": "哲学家质疑Anthropic的AI意识风险说法",
-          "summary": "Anthropic在上市前将AI可能具备意识或感知列为投资风险因素，一位哲学家对此论调表示不认同。",
-          "category": "行业",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-          "publishedAt": "2026-11-23T17:36:08.000Z"
-        },
-        {
-          "id": "00d52199bef2",
-          "title": "Hugging Face发布智能体评测构建指南",
-          "summary": "Hugging Face发文介绍如何构建与维护智能体（agentic）评测。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/agentic-evals",
-          "publishedAt": "2026-11-23T00:00:00.000Z"
-        },
-        {
-          "id": "eb2701ff66fe",
-          "title": "RoboTrack：面向真实机器人操作的点跟踪",
-          "summary": "Hugging Face发布RoboTrack，用于真实世界机器人操作场景的点跟踪方法。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/robotrack",
-          "publishedAt": "2026-11-23T17:20:37.000Z"
-        },
-        {
-          "id": "3ffa5c39e01e",
-          "title": "DeepMind用智能体与形式验证找量子算法",
-          "summary": "Google DeepMind利用智能体团队与形式验证，改进用于聚变和化学领域的量子算法。",
-          "category": "研究",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-          "publishedAt": "2026-11-23T16:59:40.000Z"
         }
       ]
     }
