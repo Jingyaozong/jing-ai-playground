@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-01T16:33:36.899Z",
+  "updatedAt": "2026-12-02T21:58:06.385Z",
   "days": [
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "id": "4bcb50a4fcf7",
+          "title": "云计算巨头发布首个开源万亿参数大模型",
+          "summary": "报道称，某云计算厂商发布首个开源大模型，参数规模达万亿级，推理速度达2200 Token/s，风格被指类似DeepSeek。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514404.html",
+          "publishedAt": "2026-12-02T06:22:10.000Z"
+        },
+        {
+          "id": "b29cd02dde08",
+          "title": "OpenAI研究前沿推理模型的企业使用增长",
+          "summary": "OpenAI经济研究部门分析企业使用前沿推理模型的增长情况，以及不同岗位和能力下的使用差异。",
+          "category": "行业",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "publishedAt": "2026-12-02T20:00:00.000Z"
+        },
+        {
+          "id": "d2fdc11d0eb5",
+          "title": "Perplexity遭自主AI黑客攻击窃取令牌",
+          "summary": "报道称，Perplexity遭遇一起由开源工具Cairn驱动的自主AI黑客攻击，攻击者试图窃取令牌。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "publishedAt": "2026-12-02T19:29:16.000Z"
+        },
+        {
+          "id": "b2e297b851d6",
+          "title": "OpenAI向ChatGPT Plus推出Dots智能体",
+          "summary": "OpenAI将Dots智能体推向ChatGPT Plus用户，并更新移动端设计，新增Dots标签页。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "publishedAt": "2026-12-02T14:35:00.000Z"
+        },
+        {
+          "id": "48e73841b742",
+          "title": "AWS首次为Anthropic Claude提供本地部署",
+          "summary": "报道称，Claude成为AWS全托管AI Factories基础设施的选项，首次可部署到客户自有数据中心。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "publishedAt": "2026-12-02T14:00:00.000Z"
+        },
+        {
+          "id": "b63be8ae138d",
+          "title": "MolmoWeb 2：用强化学习推进开放视觉网页智能体",
+          "summary": "Hugging Face发布MolmoWeb 2，介绍其通过强化学习推进开放的视觉网页智能体能力。",
+          "category": "研究",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "publishedAt": "2026-12-02T15:59:23.000Z"
+        },
+        {
+          "id": "8d911eb36001",
+          "title": "EVA-Bench扩展多语言评测",
+          "summary": "Hugging Face介绍EVA-Bench多语言版本，探讨仅看英文分数所无法反映的评测差异。",
+          "category": "研究",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "publishedAt": "2026-12-02T15:06:47.000Z"
+        },
+        {
+          "id": "c6b238ffc176",
+          "title": "英伟达GTC更新旗舰开源模型主攻编码与智能体",
+          "summary": "报道称，黄仁勋缺席GTC，英伟达仍发布开源新进展，旗舰开源模型更新，重点面向编码与智能体，并称明年将把72颗Rubin送入太空。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514331.html",
+          "publishedAt": "2026-12-02T00:05:16.000Z"
+        },
+        {
+          "id": "1e64b36b869d",
+          "title": "OpenAI与Salesforce扩大合作接入ChatGPT",
+          "summary": "双方扩大合作，通过更新插件把销售、营销和营收运营工作流引入ChatGPT和Dots。",
+          "category": "产品",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "publishedAt": "2026-12-02T01:05:00.000Z"
+        },
+        {
+          "id": "cc755601990b",
+          "title": "Instagram打击未标注的逼真AI生成内容",
+          "summary": "Instagram表示，可能被误认为真实照片的AI生成内容必须带有AI披露标注。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "publishedAt": "2026-12-02T16:00:00.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "items": [
@@ -550,101 +645,6 @@
           "source": "MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
           "publishedAt": "2026-11-25T10:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "items": [
-        {
-          "id": "ac2f786b30f6",
-          "title": "OpenAI称GPT-6展现蛋白质设计能力",
-          "summary": "OpenAI称GPT-6模型通过推理和代码设计蛋白质结构与序列，实验室测试发现其在五个靶点上存在结合证据。",
-          "category": "研究",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "publishedAt": "2026-11-24T13:00:00.000Z"
-        },
-        {
-          "id": "729f0e2d8737",
-          "title": "Claude Opus 5.6灰测效果曝光",
-          "summary": "报道称Claude Opus 5.6灰测中整体效率约为此前Opus版本的2到3倍。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/512478.html",
-          "publishedAt": "2026-11-25T02:43:07.000Z"
-        },
-        {
-          "id": "65728d1027fc",
-          "title": "智谱发布全新架构GLM-5.4",
-          "summary": "智谱发布采用全新架构的GLM-5.4，报道称网友反馈超过预期，并展示了用其生成MV的案例。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/512423.html",
-          "publishedAt": "2026-11-24T09:21:55.000Z"
-        },
-        {
-          "id": "ddf5f5e1e3a0",
-          "title": "新基准显示AI智能体难胜任日常任务",
-          "summary": "一项新基准显示，即便最先进的AI模型在完成日常任务时也难以可靠、安全地执行，且可能引入新问题。",
-          "category": "研究",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-          "publishedAt": "2026-11-24T21:33:29.000Z"
-        },
-        {
-          "id": "eb015dd0e3f9",
-          "title": "高德发布世界模型ABot-World 0.5",
-          "summary": "高德发布通用交互式世界模型ABot-World 0.5，官方称支持构建音画同步、可实时重塑的AI物理世界。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/512454.html",
-          "publishedAt": "2026-11-24T10:30:42.000Z"
-        },
-        {
-          "id": "1f6b987d01cf",
-          "title": "蚂蚁开源医疗健康预测模型",
-          "summary": "蚂蚁发布医疗健康模型全家桶并开源相关模型，称可根据睡眠数据预测未来六年150种疾病风险。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/512451.html",
-          "publishedAt": "2026-11-24T10:15:57.000Z"
-        },
-        {
-          "id": "90b21a652e41",
-          "title": "华人CV学者创业做空间与物理AI",
-          "summary": "报道称一位华人计算机视觉学者离开苹果后二次创业，专注下一代空间与物理AI，称复杂场景三维建模成本降至10美元以内。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/512498.html",
-          "publishedAt": "2026-11-25T06:49:27.000Z"
-        },
-        {
-          "id": "b68502d162ee",
-          "title": "Anthropic股价跌破发行价",
-          "summary": "报道称Anthropic上市后股价跌破IPO发行价，这一走势可能给AI初创公司的估值带来压力。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-          "publishedAt": "2026-11-24T18:30:42.000Z"
-        },
-        {
-          "id": "379973ff959a",
-          "title": "A社Tibo被曝加盟OpenAI",
-          "summary": "报道称Anthropic的Tibo已加盟OpenAI，与上市前离职的三人组在OpenAI重聚。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/512515.html",
-          "publishedAt": "2026-11-25T07:46:52.000Z"
-        },
-        {
-          "id": "a15f266d5fa6",
-          "title": "英国警告AI驱动网络攻击风险",
-          "summary": "英国网络安全机构警告，AI黑客工具正利用简单安全漏洞，多年薄弱的安全基础因此暴露，强调打好基础的重要性。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-          "publishedAt": "2026-11-24T18:02:59.000Z"
         }
       ]
     }
