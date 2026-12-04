@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-02T21:58:06.385Z",
+  "updatedAt": "2026-12-04T01:24:20.655Z",
   "days": [
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "id": "c86dc9c84cf7",
+          "title": "Molmo 3：开源视觉语言模型新增3D理解能力",
+          "summary": "Hugging Face发布Molmo 3，官方称其为开源视觉语言模型，新增3D理解与定位能力。",
+          "category": "模型",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "publishedAt": "2026-12-03T15:55:32.000Z"
+        },
+        {
+          "id": "945434b71ed2",
+          "title": "OpenAI介绍对齐测量方法：静态评测、监控与审计",
+          "summary": "OpenAI发文说明其通过静态评测、训练与部署期间监控、对抗性审计三种方式测量对齐，并指出各方法的局限。",
+          "category": "研究",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "publishedAt": "2026-12-03T12:00:00.000Z"
+        },
+        {
+          "id": "75e5dd0c4a7c",
+          "title": "Gemini API支持对话中途更新指令并保留缓存",
+          "summary": "Google在Gemini API中推出对话中途指令功能，可在保留提示缓存的同时更新系统指令和工具。",
+          "category": "产品",
+          "source": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "publishedAt": "2026-12-03T18:00:00.000Z"
+        },
+        {
+          "id": "b29cd02dde08",
+          "title": "OpenAI经济研究：前沿推理模型企业需求增长",
+          "summary": "OpenAI经济研究分析了企业对前沿推理模型的使用增长情况，以及不同岗位和能力间的使用差异。",
+          "category": "行业",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "publishedAt": "2026-12-02T20:00:00.000Z"
+        },
+        {
+          "id": "d2473b0fef1d",
+          "title": "报道称GPU租赁价格持稳，AI关键指标未转红",
+          "summary": "TechCrunch报道，受关注的GPU租赁价格保持稳定，算力市场正评估英伟达的状况。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "publishedAt": "2026-12-03T19:59:55.000Z"
+        },
+        {
+          "id": "cbe7fe7c43bf",
+          "title": "VisionPsy2：面向端侧视觉语言模型的亚1B探索",
+          "summary": "Hugging Face发布VisionPsy2，聚焦参数低于10亿的端侧视觉语言模型方向。",
+          "category": "模型",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "publishedAt": "2026-12-03T05:01:31.000Z"
+        },
+        {
+          "id": "8d911eb36001",
+          "title": "EVA-Bench扩展多语言，揭示英语分数盲区",
+          "summary": "Hugging Face发布EVA-Bench多语言版本，指出仅看英语评测分数无法反映其他语言表现。",
+          "category": "研究",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "publishedAt": "2026-12-02T15:06:47.000Z"
+        },
+        {
+          "id": "65ef22593d54",
+          "title": "上海创智学院学生从零训练千亿级开源基模",
+          "summary": "量子位报道，上海创智学院一群学生从零训练出千亿级开源基础模型，跻身300B量级第一梯队。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514531.html",
+          "publishedAt": "2026-12-03T04:59:37.000Z"
+        },
+        {
+          "id": "c0418426390d",
+          "title": "中国玩家做高阶AI数据，对标Mercor实现十倍增长",
+          "summary": "量子位报道，有中国团队对标估值200亿美元的Mercor做高阶数据业务，称实现10倍增长。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514545.html",
+          "publishedAt": "2026-12-03T06:41:33.000Z"
+        },
+        {
+          "id": "4cb875fa8c03",
+          "title": "Intuit与OpenAI合作打造NightFalcon安全工具",
+          "summary": "OpenAI称NightFalcon结合Intuit业务上下文与其网络安全能力，可自动调查并指导修复。",
+          "category": "产品",
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "publishedAt": "2026-12-03T14:00:00.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [
@@ -550,101 +645,6 @@
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
           "publishedAt": "2026-11-25T22:44:32.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "items": [
-        {
-          "id": "fb19c642f1b7",
-          "title": "OpenAI合并Chat与Work，重度用户或更早触限",
-          "summary": "OpenAI称将把Chat与Work体验合并，并在ChatGPT中引入统一用量计量，重度用户可能更早达到使用上限。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-          "publishedAt": "2026-11-25T20:03:27.000Z"
-        },
-        {
-          "id": "d7b28b808e94",
-          "title": "标普考虑因治理与关键人风险下调英伟达评级",
-          "summary": "报道称标普可能将英伟达信用评级下调至AA-，即第四高评级，理由涉及公司治理和关键人风险。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-          "publishedAt": "2026-11-25T22:44:32.000Z"
-        },
-        {
-          "id": "b4fddd7d3c17",
-          "title": "Amodei称“向AI交出人类控制权”指控荒谬",
-          "summary": "Anthropic CEO Dario Amodei回应竞争对手指责，否认自己主张把人类能动性交给AI，尽管多家公司正加速自动化研究。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-          "publishedAt": "2026-11-25T19:44:24.000Z"
-        },
-        {
-          "id": "9d204a99ce77",
-          "title": "亚马逊与Meta据称洽谈解除AI代理Muse封锁",
-          "summary": "报道称双方正讨论一项潜在交易，以结束对AI代理Muse持续两个月的封锁。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-          "publishedAt": "2026-11-25T14:10:18.000Z"
-        },
-        {
-          "id": "5b2e3451b1a5",
-          "title": "多州总检察长反对Character.AI拍卖用户私聊数据",
-          "summary": "州总检察长称Character.AI破产出售方案包含超2100万美国账户的敏感数据，其中210万注册者为未成年人。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-          "publishedAt": "2026-11-25T17:35:58.000Z"
-        },
-        {
-          "id": "8b23f29d590b",
-          "title": "纽约州禁止AI聊天机器人玩具五年",
-          "summary": "纽约州对AI聊天机器人玩具实施五年禁令；Common Sense Media研究称此类产品存在不当内容暴露和情感发展风险。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-          "publishedAt": "2026-11-25T18:11:46.000Z"
-        },
-        {
-          "id": "3d2697b636d7",
-          "title": "基于Nemotron 3.5 Parse的开放数据与微调实践",
-          "summary": "介绍在Nemotron 3.5 Parse基础上开展开放数据、微调以及更快推理的相关工作。",
-          "category": "模型",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-          "publishedAt": "2026-11-26T05:05:36.000Z"
-        },
-        {
-          "id": "ef02d096cf97",
-          "title": "AI数据中心建设变难，新型云厂商承压",
-          "summary": "报道称英伟达只在数据中心接近可运行时才提供支持，新型云厂商同时面临建设延期和债务成本上升。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-          "publishedAt": "2026-11-25T15:41:43.000Z"
-        },
-        {
-          "id": "88bd06d7e0e9",
-          "title": "科学家为AI代理划定使用边界",
-          "summary": "讨论科学家在科研中使用AI代理时划定的界限与可接受范围。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-          "publishedAt": "2026-11-25T18:52:55.000Z"
-        },
-        {
-          "id": "aa2815536f14",
-          "title": "AI正给美国公开记录系统带来压力",
-          "summary": "报道以佛蒙特州小镇为例，称AI相关请求正给地方公开记录处理工作带来压力。",
-          "category": "行业",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-          "publishedAt": "2026-11-25T10:00:00.000Z"
         }
       ]
     }
