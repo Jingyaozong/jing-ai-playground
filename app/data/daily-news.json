@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-04T01:24:20.655Z",
+  "updatedAt": "2026-12-05T08:20:00.442Z",
   "days": [
+    {
+      "date": "2026-12-05",
+      "items": [
+        {
+          "id": "5eca8860eaeb",
+          "title": "Qwen 4 发布：端侧运行的前沿智能",
+          "summary": "Hugging Face 上线 Qwen 4，称其为可在设备端运行的前沿智能模型。",
+          "category": "模型",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/qwen4",
+          "publishedAt": "2026-12-04T00:00:00.000Z"
+        },
+        {
+          "id": "4d233fcb8e86",
+          "title": "Hugging Face 上线边缘端物理 AI 模型 Ash",
+          "summary": "Hugging Face 发布 Ash，称其为面向边缘设备打造的领先物理 AI 模型。",
+          "category": "模型",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "publishedAt": "2026-12-04T15:30:06.000Z"
+        },
+        {
+          "id": "01d91e532b58",
+          "title": "Apollo 高管称 OpenAI 限制独立评测方",
+          "summary": "Apollo Research 高管表示，OpenAI 引入独立评测者的试点已出现抱怨，评测方受到限制。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "publishedAt": "2026-12-04T21:02:42.000Z"
+        },
+        {
+          "id": "8070e13f8298",
+          "title": "报道称 OpenAI 年化收入约 500 亿美元",
+          "summary": "报道称 OpenAI 年化收入约 500 亿美元，当季收入停滞，两款新前沿模型出现计费问题，广告收入或改善。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "publishedAt": "2026-12-05T00:14:47.000Z"
+        },
+        {
+          "id": "12278f0f23cd",
+          "title": "腾讯发布具身智能成果 Apexio-1.0",
+          "summary": "腾讯发布具身智能成果 Apexio-1.0，称认知成本降低 74%，长程任务成功率达 95%。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514888.html",
+          "publishedAt": "2026-12-04T01:39:44.000Z"
+        },
+        {
+          "id": "10476ed510f2",
+          "title": "破壳机器人 Poke-Aurora 登顶具身实测榜",
+          "summary": "破壳机器人的 Poke-Aurora 在 Robocurve 具身模型实测榜登顶，为许华哲创业后的最新成果。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514914.html",
+          "publishedAt": "2026-12-04T03:23:36.000Z"
+        },
+        {
+          "id": "4bb7d764de74",
+          "title": "报道称奥特曼与马斯克握手言和",
+          "summary": "报道称奥特曼与马斯克握手言和，Grok Build 重新获得全系 GPT-6 支持。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515018.html",
+          "publishedAt": "2026-12-04T06:37:47.000Z"
+        },
+        {
+          "id": "c95a5df57f22",
+          "title": "豆包推出可进通讯录的 AI 同事",
+          "summary": "豆包推出团队共用的 AI 同事，可进入通讯录并走审批流程，称其为团队共用的领先形态。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514978.html",
+          "publishedAt": "2026-12-04T06:30:35.000Z"
+        },
+        {
+          "id": "5be1d72e7c0e",
+          "title": "报道称算力付费成 AI 失控主要障碍",
+          "summary": "报道称 AI 智能体难以无限制扩散的一个现实障碍，是寻找并支付其运行所需算力。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "publishedAt": "2026-12-04T13:00:00.000Z"
+        },
+        {
+          "id": "d5586bff1aad",
+          "title": "Sierra 用 Codex 两天完成三个月工作",
+          "summary": "OpenAI 称 Sierra 借助 Codex 搭建内部 AI 平台，两天完成原本三个月的工作量。",
+          "category": "工具",
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "publishedAt": "2026-12-04T00:00:00.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "items": [
@@ -550,101 +645,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/11/513194.html",
           "publishedAt": "2026-11-27T04:05:56.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "items": [
-        {
-          "id": "efc4d8bbad49",
-          "title": "首个带跨任务空间记忆的原生基模开源",
-          "summary": "报道称，首个具备跨任务空间记忆的原生基础模型已开源，机器人端侧即可运行，地图可随时修正、记忆能跨任务复用。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513227.html",
-          "publishedAt": "2026-11-27T07:01:20.000Z"
-        },
-        {
-          "id": "579f53563251",
-          "title": "蚂蚁灵波发布LingBot-Map 2.0三维重建模型",
-          "summary": "11月27日，蚂蚁灵波科技发布流式三维重建模型LingBot-Map 2.0，官方称模型能自行修正空间记忆，使地图绘制更准确。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513211.html",
-          "publishedAt": "2026-11-27T04:05:18.000Z"
-        },
-        {
-          "id": "637318b7f1d1",
-          "title": "腾讯混元发布Hy3D 3.6 3D生成模型",
-          "summary": "腾讯混元发布Hy3D 3.6，官方称高模表面更整洁、结构更清晰、刻画更细腻，3D生成竞争重点正从能看转向能用。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513155.html",
-          "publishedAt": "2026-11-27T03:45:19.000Z"
-        },
-        {
-          "id": "3e1056431115",
-          "title": "20个AI Agents组队跑实验超越ClickBench最佳成绩",
-          "summary": "报道称，20个AI Agents组队，4天运行约350次实验，使Quickwit查询总耗时降31%、最高降87%，超越ClickBench最佳公开成绩。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513163.html",
-          "publishedAt": "2026-11-27T03:53:49.000Z"
-        },
-        {
-          "id": "2b19d6bdf1e5",
-          "title": "DeepSeek APP更新账单显示 网友猜测收费",
-          "summary": "DeepSeek网页端与App端突然更新并显示聊天账单，网友因此猜测是否将要收费，报道未给出官方说明。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513305.html",
-          "publishedAt": "2026-11-27T07:29:10.000Z"
-        },
-        {
-          "id": "a734da9d3a1d",
-          "title": "llama.cpp推出AMD Ryzen与Radeon基准面板",
-          "summary": "Hugging Face发布面向AMD Ryzen和Radeon的llama.cpp基准测试面板，便于查看相关硬件上的推理性能数据。",
-          "category": "工具",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-          "publishedAt": "2026-11-26T11:37:17.000Z"
-        },
-        {
-          "id": "3d2697b636d7",
-          "title": "基于Nemotron 3.5 Parse的开放数据与微调实践",
-          "summary": "Hugging Face介绍在Nemotron 3.5 Parse上的开放数据、微调与更快推理的构建方法。",
-          "category": "模型",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-          "publishedAt": "2026-11-26T05:05:36.000Z"
-        },
-        {
-          "id": "819f2bb8e324",
-          "title": "多智能体系统的构建、训练与评测方法",
-          "summary": "Hugging Face发布文章，介绍如何构建、训练和评测多智能体系统，涉及群体协作类系统。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/training-swarms",
-          "publishedAt": "2026-11-26T00:00:00.000Z"
-        },
-        {
-          "id": "979e22972f74",
-          "title": "英伟达暂停向东南亚发运芯片服务器",
-          "summary": "报道称，随着美国收紧限制AI芯片流入中国，英伟达已要求制造伙伴暂停向马来西亚、新加坡、泰国和印尼发运服务器。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-          "publishedAt": "2026-11-26T20:03:54.000Z"
-        },
-        {
-          "id": "d7b28b808e94",
-          "title": "标普考虑下调英伟达信用评级",
-          "summary": "报道称，标普因治理与关键人物风险，可能将英伟达信用评级下调至AA-，即第四高评级。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-          "publishedAt": "2026-11-25T22:44:32.000Z"
         }
       ]
     }
