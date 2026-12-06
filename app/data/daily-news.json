@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-05T08:20:00.442Z",
+  "updatedAt": "2026-12-06T08:02:27.337Z",
   "days": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "id": "3654f615d478",
+          "title": "OpenAI称证伪四维光滑庞加莱猜想",
+          "summary": "OpenAI宣称通过两条技术路线寻找四维空间反例，证伪了四维光滑庞加莱猜想。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515507.html",
+          "publishedAt": "2026-12-05T09:05:18.000Z"
+        },
+        {
+          "id": "6c4f043797f3",
+          "title": "Anthropic公开Claude预训练loss曲线",
+          "summary": "Anthropic公开历代Claude训练底牌，报道称其烧掉的算力远低于预期。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515539.html",
+          "publishedAt": "2026-12-05T09:19:34.000Z"
+        },
+        {
+          "id": "ada3db766c6a",
+          "title": "国产开源15B模型达奥数金牌水平",
+          "summary": "MiniCPM5-15B-A2.5B开源发布，官方称奥数金牌正式进入15B模型时代，手机即可运行。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515458.html",
+          "publishedAt": "2026-12-05T07:43:14.000Z"
+        },
+        {
+          "id": "4d5ed2a08cb2",
+          "title": "DeepSeek改造为循环Transformer",
+          "summary": "研究将循环结构放入编码器，报道称4张GPU即可循环8轮，并探讨其实际效果。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515552.html",
+          "publishedAt": "2026-12-05T09:22:59.000Z"
+        },
+        {
+          "id": "bdb49b1ce2bc",
+          "title": "MSRA开源Agent框架性能胜官方Harness",
+          "summary": "MSRA推出全新开源Agent框架，报道称仅用一个bash就跑赢御三家的官方Harness。",
+          "category": "工具",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515599.html",
+          "publishedAt": "2026-12-06T04:13:24.000Z"
+        },
+        {
+          "id": "01d91e532b58",
+          "title": "Apollo高管称OpenAI限制独立评估者",
+          "summary": "Apollo Research高管表示，OpenAI在其实验室托管独立评估者的试点已引发抱怨。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "publishedAt": "2026-12-04T21:02:42.000Z"
+        },
+        {
+          "id": "4f74d0be6288",
+          "title": "OpenAI与Anthropic就密码学进展发联合声明",
+          "summary": "两家公司报告部分在线密码学存在弱点，支持加快采用未受影响的NIST后量子标准。",
+          "category": "行业",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "publishedAt": "2026-12-05T09:00:00.000Z"
+        },
+        {
+          "id": "5b5935909a68",
+          "title": "YouTube停止向纯AI曲目支付订阅分成",
+          "summary": "YouTube称将把“完全AI”曲目排除在订阅分成之外，但未下架或完全取消其变现。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "publishedAt": "2026-12-05T18:51:03.000Z"
+        },
+        {
+          "id": "8070e13f8298",
+          "title": "报道称OpenAI年化收入约500亿美元",
+          "summary": "报道称OpenAI年化收入约500亿美元，当季收入停滞，两款新前沿模型出现计费问题。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "publishedAt": "2026-12-05T00:14:47.000Z"
+        },
+        {
+          "id": "195b4d35c908",
+          "title": "武汉理工1999年Agent论文引关注",
+          "summary": "一篇上世纪国产Agent论文走红，满篇当今AI热词，报道称1999年就提出Agent需具备记忆。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515519.html",
+          "publishedAt": "2026-12-05T09:13:19.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "items": [
@@ -568,83 +663,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/11/513695.html",
           "publishedAt": "2026-11-29T06:37:47.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "items": [
-        {
-          "id": "efc4d8bbad49",
-          "title": "首个带跨任务空间记忆的原生基模开源",
-          "summary": "报道称，首个具备跨任务空间记忆的原生基础模型已开源，可在机器人端侧运行，地图可随时修正、记忆能跨任务复用。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513227.html",
-          "publishedAt": "2026-11-27T07:01:20.000Z"
-        },
-        {
-          "id": "579f53563251",
-          "title": "蚂蚁灵波发布LingBot-Map 2.0三维重建模型",
-          "summary": "11月27日，蚂蚁灵波科技发布流式三维重建模型LingBot-Map 2.0，报道称模型能自行修正“空间记忆”，让地图更准确。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513211.html",
-          "publishedAt": "2026-11-27T04:05:18.000Z"
-        },
-        {
-          "id": "c2bd79531046",
-          "title": "LTX-2.5在Trainium3上生成视频",
-          "summary": "Hugging Face发布内容，介绍在Trainium3上使用LTX-2.5生成视频的实践。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/video-trainium3",
-          "publishedAt": "2026-11-27T00:00:00.000Z"
-        },
-        {
-          "id": "47e927e57960",
-          "title": "卡帕西用Claude做出“美国版《文明》”",
-          "summary": "报道称，卡帕西用Claude生成了一款即时交互工具，被网友玩成全球接力赛，引发对大模型现做交互工具的讨论。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513428.html",
-          "publishedAt": "2026-11-28T05:54:46.000Z"
-        },
-        {
-          "id": "2b19d6bdf1e5",
-          "title": "DeepSeek APP更新账单引收费猜测",
-          "summary": "报道称，DeepSeek网页端与App端突然显示聊天账单，网友猜测是否将要收费。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513305.html",
-          "publishedAt": "2026-11-27T07:29:10.000Z"
-        },
-        {
-          "id": "ca65119ba78f",
-          "title": "商汤大装置获Token工厂智算最高评级",
-          "summary": "报道称，商汤大装置Token工厂获中国信通院Token工厂智算能力评估“全栈服务型·领先级”认证，为全国首批首家。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513346.html",
-          "publishedAt": "2026-11-27T11:18:24.000Z"
-        },
-        {
-          "id": "5bdd6335cec8",
-          "title": "众擎开放人形机器人大小脑与生态计划",
-          "summary": "众擎开放人形机器人大小脑，并推出10亿产业级生态支持计划，称团队真机验证成果可作为后续开发起点。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513352.html",
-          "publishedAt": "2026-11-27T14:07:33.000Z"
-        },
-        {
-          "id": "27dfd36c46dd",
-          "title": "钛动科技与腾讯云达成战略合作",
-          "summary": "钛动科技与腾讯云宣布战略合作，称将用AI帮助企业拓展全球增长空间。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513194.html",
-          "publishedAt": "2026-11-27T04:05:56.000Z"
         }
       ]
     }
