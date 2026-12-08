@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-07T08:50:15.556Z",
+  "updatedAt": "2026-12-08T11:12:18.961Z",
   "days": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "id": "f49b98fb3eb8",
+          "title": "GPT-6.3与Sonnet 5.6疑似提前曝光",
+          "summary": "报道称GPT-6.3和Sonnet 5.6两款基座模型双双偷跑，基础模型竞争持续升温，文中还提到87美元生成复杂3D作品。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515954.html",
+          "publishedAt": "2026-12-08T05:59:40.000Z"
+        },
+        {
+          "id": "06edc1701f38",
+          "title": "阿里视频模型HappyWan实测接近SOTA",
+          "summary": "报道称阿里视频模型合体首作HappyWan实测达准SOTA水平，支持45秒直出与70个全模态参考，由LibTV联合首发。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515917.html",
+          "publishedAt": "2026-12-08T02:51:50.000Z"
+        },
+        {
+          "id": "cf3c09445190",
+          "title": "OmAI发布端侧多模态决策模型VLX-Decide",
+          "summary": "OmAI联汇正式发布面向物理AI的端侧原生多模态模型VLX-Decide，官方称其构建完整的端侧通用大脑底座。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515914.html",
+          "publishedAt": "2026-12-08T02:50:12.000Z"
+        },
+        {
+          "id": "6dffcde38540",
+          "title": "讯飞医疗影像大模型登顶哈佛ReXrank",
+          "summary": "报道称讯飞医疗影像大模型在1万例未公开病例盲测中排名第一，登顶哈佛ReXrank，并探索影像云平台加大模型的运营模式。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515891.html",
+          "publishedAt": "2026-12-08T01:01:02.000Z"
+        },
+        {
+          "id": "25e08989eeb4",
+          "title": "报道称英伟达与中方监管秘密协议助中国AI追赶",
+          "summary": "报道称DeepSeek表示其2024年训练前沿大模型所用技术，涉及英伟达与中国政府之间的一项秘密协议。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "publishedAt": "2026-12-07T21:23:35.000Z"
+        },
+        {
+          "id": "0eef94f89e04",
+          "title": "OpenAI首席科学家称必须设定停止点",
+          "summary": "OpenAI首席科学家Jakub Pachocki表示最担心AI领域出现军备竞赛，认为不受约束的发展可能带来风险，必须确立停止点。",
+          "category": "行业",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "publishedAt": "2026-12-07T11:21:08.000Z"
+        },
+        {
+          "id": "e247d10d1448",
+          "title": "谷歌与Kaggle推出AI评测强化课程",
+          "summary": "谷歌宣布与Kaggle合作推出为期5天的AI Evaluation Intensive课程，目前报名已开放。",
+          "category": "研究",
+          "source": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "publishedAt": "2026-12-07T18:00:00.000Z"
+        },
+        {
+          "id": "1db277e961ee",
+          "title": "英伟达在NeurIPS开放模型供研究使用",
+          "summary": "英伟达在NeurIPS会议上向研究者提供可自行拥有和调整的开放模型，用于攻克各自领域的难题。",
+          "category": "模型",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "publishedAt": "2026-12-07T22:09:17.000Z"
+        },
+        {
+          "id": "93be3c001e0b",
+          "title": "Cohere更新开源转写模型并推出nano版",
+          "summary": "Cohere更新其开源语音转写模型，新增可清理语音的听写模式，同时发布nano小版本。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "publishedAt": "2026-12-07T14:00:00.000Z"
+        },
+        {
+          "id": "f4bbeef1469b",
+          "title": "Instinct与DoorDash合作推进智能体配送",
+          "summary": "报道称Instinct与DoorDash达成合作，尝试让AI智能体代为下单，为外卖配送引入更高程度的自动化。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "publishedAt": "2026-12-07T23:21:34.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "items": [
@@ -568,101 +663,6 @@
           "source": "NVIDIA Blog",
           "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
           "publishedAt": "2026-12-01T10:00:52.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "items": [
-        {
-          "id": "e210335f8137",
-          "title": "AI攻破黎曼猜想升级版，华人创业公司成果",
-          "summary": "报道称，一家由00后华人创办的创业公司用AI攻破了黎曼猜想的“升级版”，称AI在数学领域接连取得突破。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513824.html",
-          "publishedAt": "2026-11-30T03:49:14.000Z"
-        },
-        {
-          "id": "c1f496b58ca9",
-          "title": "Claude攻破RSA传闻反转，马斯克围观",
-          "summary": "报道称，500万人围观了Claude“攻破RSA-2048”的说法，随后出现反转，指Anthropic方面另有安排。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513838.html",
-          "publishedAt": "2026-11-30T06:06:27.000Z"
-        },
-        {
-          "id": "4ebbbef2251b",
-          "title": "范式智能开源Phai-A1与Phai-M1模型",
-          "summary": "范式智能（前第四范式）宣布首批自研基础模型Phai-A1、Phai-M1正式开源，权重已上线Hugging Face与ModelScope。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513820.html",
-          "publishedAt": "2026-11-30T03:41:09.000Z"
-        },
-        {
-          "id": "cd250484835a",
-          "title": "物原科技发布物理世界模拟器TensorOrbit",
-          "summary": "物原科技发布物理世界模拟器TensorOrbit，官方称10秒可生成AI自主进化训练场，无需传统仿真器或真机，训练后可直接部署。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513865.html",
-          "publishedAt": "2026-11-30T06:34:16.000Z"
-        },
-        {
-          "id": "b44c9e89437b",
-          "title": "Manifold AI流形空间登顶RoboDojo主榜",
-          "summary": "报道称，Manifold AI流形空间无需Agent即在RoboDojo主榜登顶，称物理AI开始创造生产力。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513753.html",
-          "publishedAt": "2026-11-29T14:27:14.000Z"
-        },
-        {
-          "id": "e3a567ff8d08",
-          "title": "中国电信天翼云与无问芯穹合资公司揭牌",
-          "summary": "中国电信天翼云与无问芯穹合资公司揭牌，称将以国产推理引擎夯实国产AI算力底座，加速布局国产化推理服务。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513872.html",
-          "publishedAt": "2026-11-30T07:03:30.000Z"
-        },
-        {
-          "id": "d70cce037ed6",
-          "title": "o1之父建议优秀学生抓紧辍学搞AI",
-          "summary": "报道称，o1之父劝优秀学生抓紧辍学并加入AI实验室，称等毕业再来搞AI就晚了。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513767.html",
-          "publishedAt": "2026-11-29T14:27:27.000Z"
-        },
-        {
-          "id": "76697cda234f",
-          "title": "自动驾驶卡车三年20倍，称开始收“复利”",
-          "summary": "报道称自动驾驶卡车业务三年增长20倍，将其归为原生货运物理AI，称行业开始收获“复利”。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/11/513789.html",
-          "publishedAt": "2026-11-30T00:41:41.000Z"
-        },
-        {
-          "id": "6b99468b971a",
-          "title": "印度AI编程公司Rocket即将关停",
-          "summary": "报道称，获Accel与Salesforce Ventures投资的印度AI编程公司Rocket即将关停，因投资人取消融资轮，仅剩数月资金。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-          "publishedAt": "2026-11-29T15:36:00.000Z"
-        },
-        {
-          "id": "ae1e2b094076",
-          "title": "两家初创探索智能隐形眼镜与智能绷带",
-          "summary": "报道称，两家初创公司正探索可穿戴技术新方向，把电子器件直接做到人眼和皮肤上，涉及智能隐形眼镜与智能绷带。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-          "publishedAt": "2026-11-29T21:54:57.000Z"
         }
       ]
     }
