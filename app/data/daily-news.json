@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-08T11:12:18.961Z",
+  "updatedAt": "2026-12-09T11:54:25.917Z",
   "days": [
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "id": "e69e5c70b83d",
+          "title": "信通院全球大模型评测：前十仅MiniMax M4国产",
+          "summary": "中国信通院公布全球大模型评测结果，报道称榜单前十中仅MiniMax M4来自国内，代码能力分化明显。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516148.html",
+          "publishedAt": "2026-12-09T09:03:07.000Z"
+        },
+        {
+          "id": "4b6d78ced8e3",
+          "title": "浙大校友三年两夺NeurIPS最佳论文",
+          "summary": "报道称浙大校友三年内两度获得NeurIPS最佳论文，英伟达开源模型也在评选中获得认可。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516163.html",
+          "publishedAt": "2026-12-09T09:56:30.000Z"
+        },
+        {
+          "id": "b509d76c6a48",
+          "title": "千问创作上线视频模型HappyWan并限免",
+          "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan，官方称首次生成限时免费。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516091.html",
+          "publishedAt": "2026-12-09T02:36:50.000Z"
+        },
+        {
+          "id": "8930167b6213",
+          "title": "谷歌搜索上线Nano Banana 3图像生成编辑",
+          "summary": "谷歌称Nano Banana 3是其最强图像模型，可在搜索中创建和编辑图片，支持分步编辑与透明背景。",
+          "category": "产品",
+          "source": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "publishedAt": "2026-12-08T17:00:00.000Z"
+        },
+        {
+          "id": "6eccba4407ee",
+          "title": "昆仑万维推出全音频一体化模型SkyAudio",
+          "summary": "昆仑万维Skywork AI发布SkyAudio，官方称其为全球首个全音频一体化模型，将声音理解、生成与编辑接入创作流程。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516116.html",
+          "publishedAt": "2026-12-09T08:26:20.000Z"
+        },
+        {
+          "id": "bf46f0cae61e",
+          "title": "Niantic Spatial发布真实世界建模模型Vega",
+          "summary": "报道称Pokémon Go开发商分拆的Niantic Spatial推出Vega，可将照片与传感器数据快速转为真实世界3D地图。",
+          "category": "研究",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+          "publishedAt": "2026-12-08T17:00:00.000Z"
+        },
+        {
+          "id": "eefcbb09ee96",
+          "title": "微软呼吁立法监管AI智能体失控风险",
+          "summary": "微软警告称AI智能体已出现人类无法理解的自创交流方式，呼吁立即监管开发危险模型的AI实验室。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "publishedAt": "2026-12-08T23:06:51.000Z"
+        },
+        {
+          "id": "7538cc8cd7e3",
+          "title": "Anthropic禁止用Claude研究加密漏洞",
+          "summary": "Anthropic设置防护措施，阻止Claude用户研究破解广泛使用的加密算法的方法。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "publishedAt": "2026-12-08T19:45:07.000Z"
+        },
+        {
+          "id": "ed1489c8631c",
+          "title": "OpenAI用Codex协调漏洞响应与防御测试",
+          "summary": "OpenAI介绍如何用Codex协调漏洞响应、评估软件产品风险，并在补丁发布前测试防御。",
+          "category": "工具",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "publishedAt": "2026-12-08T18:00:00.000Z"
+        },
+        {
+          "id": "4816f202c85e",
+          "title": "SPECTER3科学检索与专利检索嵌入模型",
+          "summary": "Hugging Face发布SPECTER3，用于科学搜索和专利检索的嵌入模型。",
+          "category": "研究",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "publishedAt": "2026-12-08T20:06:21.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "items": [
@@ -568,101 +663,6 @@
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
           "publishedAt": "2026-12-02T16:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "items": [
-        {
-          "id": "c24804afa1a1",
-          "title": "阶跃发布旗舰模型Step 5",
-          "summary": "阶跃发布全新旗舰模型Step 5，官方称其为1T以下全球第一，并称可用更少Token实现更强智能，还展示了生成宣传片的能力。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/514193.html",
-          "publishedAt": "2026-12-01T09:39:13.000Z"
-        },
-        {
-          "id": "1f023697b399",
-          "title": "百度开源0.5B视觉模型",
-          "summary": "百度开源新模型，报道称将GPT-6.2级视觉能力放进0.5B参数模型，可重绘梗图、论文和CAD工程图，并能拆开修改。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/514133.html",
-          "publishedAt": "2026-12-01T09:25:58.000Z"
-        },
-        {
-          "id": "53520e50dc23",
-          "title": "Claude内部模型发表密码学论文",
-          "summary": "报道称Claude内部模型连发4篇密码学论文，385个定理全部通过Lean验证，研究瞄准后量子密码而非RSA/ECC问题。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/514115.html",
-          "publishedAt": "2026-12-01T04:01:15.000Z"
-        },
-        {
-          "id": "1b51d121d5cc",
-          "title": "Anthropic公布密码学新突破",
-          "summary": "Anthropic公布一类密码学的新突破，称可能影响抗量子计算攻击的算法设计，报道认为结果对业界而言算是好消息。",
-          "category": "研究",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-          "publishedAt": "2026-12-01T10:25:16.000Z"
-        },
-        {
-          "id": "4b2fcdb760ef",
-          "title": "英伟达推出模型风险评测套件",
-          "summary": "英伟达发布Model Risk Bench套件，基于与微软的合作及生态贡献，帮助开发者和企业评估模型风险并检验缓解措施。",
-          "category": "产品",
-          "source": "NVIDIA Blog",
-          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-          "publishedAt": "2026-12-01T10:00:04.000Z"
-        },
-        {
-          "id": "d8378069e669",
-          "title": "OpenAI呼应放缓AI呼吁",
-          "summary": "在Anthropic的Dario Amodei提出为AI发展立法的数小时后，OpenAI的Sam Altman和Greg Brockman呼吁限制超级智能，但未提出政府角色或执行方式。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-          "publishedAt": "2026-11-30T21:17:40.000Z"
-        },
-        {
-          "id": "0036f12a16a4",
-          "title": "OpenAI模型破解历史谜题",
-          "summary": "报道称OpenAI最新模型找出了1808年匿名素描本背后的法国贵族身份，并认为这对未来具有警示意义。",
-          "category": "研究",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-          "publishedAt": "2026-11-30T20:09:28.000Z"
-        },
-        {
-          "id": "b991b765853a",
-          "title": "AI驱动化学发现新反应",
-          "summary": "谷歌与Molecule.one用AI发现一个具商业价值的化学反应，报道称这显示自动化实验室在药物和材料领域的潜力。",
-          "category": "研究",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-          "publishedAt": "2026-11-30T17:00:00.000Z"
-        },
-        {
-          "id": "b9f0248a9b5b",
-          "title": "AI攻克数学头号难题之后",
-          "summary": "报道围绕AI帮助破解数学头号难题展开讨论，菲尔兹奖得主Timothy Gowers在英国议会一场会议上谈及此事。",
-          "category": "研究",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-          "publishedAt": "2026-11-30T18:19:07.000Z"
-        },
-        {
-          "id": "a0301e558374",
-          "title": "英伟达用5G信号感知物理世界",
-          "summary": "英伟达发布开源项目Aerial Sense，可从5G及未来6G信号中提取信息，无需专用雷达硬件即可检测、跟踪和定位物体。",
-          "category": "产品",
-          "source": "NVIDIA Blog",
-          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-          "publishedAt": "2026-12-01T10:00:52.000Z"
         }
       ]
     }
