@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-09T11:54:25.917Z",
+  "updatedAt": "2026-12-10T14:48:37.323Z",
   "days": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "id": "e69e5c70b83d",
+          "title": "信通院全球大模型评测：前十仅MiniMax M4国产",
+          "summary": "中国信通院公布全球大模型评测结果，报道称前十席位中仅MiniMax M4来自国内，代码能力分化明显。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516148.html",
+          "publishedAt": "2026-12-09T09:03:07.000Z"
+        },
+        {
+          "id": "c0e53d551b2c",
+          "title": "秘塔AI视频降价：15秒2K仅两毛",
+          "summary": "报道称秘塔将AI视频生成价格降至约1分钱每秒，15秒2K视频仅需两毛，采用MiniMax H3模型。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516214.html",
+          "publishedAt": "2026-12-09T15:22:15.000Z"
+        },
+        {
+          "id": "4b6d78ced8e3",
+          "title": "浙大校友再夺NeurIPS最佳论文",
+          "summary": "报道称浙大校友三年内两获NeurIPS最佳论文，英伟达开源模型获学术界认可。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516163.html",
+          "publishedAt": "2026-12-09T09:56:30.000Z"
+        },
+        {
+          "id": "d07834eb3d56",
+          "title": "OpenAI研究估算ChatGPT能耗与水耗",
+          "summary": "OpenAI发布新研究，估算回答ChatGPT和Codex查询所消耗的能源、水与排放，并说明方法与局限。",
+          "category": "研究",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "publishedAt": "2026-12-09T09:00:00.000Z"
+        },
+        {
+          "id": "9d71440dbde0",
+          "title": "MIT核查AI 2027预测是否兑现",
+          "summary": "MIT Technology Review回顾AI Futures Project的AI 2027报告，核查其对AI发展进程的预测是否如期实现。",
+          "category": "行业",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "publishedAt": "2026-12-09T14:54:05.000Z"
+        },
+        {
+          "id": "6eccba4407ee",
+          "title": "昆仑万维推出全音频一体化模型SkyAudio",
+          "summary": "昆仑万维Skywork AI发布SkyAudio，称其为全球首个全音频一体化模型，将声音理解、生成与编辑接入创作流程。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516116.html",
+          "publishedAt": "2026-12-09T08:26:20.000Z"
+        },
+        {
+          "id": "83f53d7fcbd4",
+          "title": "QVAC发布多语种语音识别模型TranscribePsy2",
+          "summary": "Hugging Face发布QVAC TranscribePsy2，称其多语种语音识别更准确，支持从手机到GPU运行。",
+          "category": "模型",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "publishedAt": "2026-12-10T09:18:08.000Z"
+        },
+        {
+          "id": "361e2de483d0",
+          "title": "面向欧盟AI办公室的操纵危害评测标准",
+          "summary": "Hugging Face发布开放、标准化的报告方案，用于欧盟AI办公室的有害操纵评测。",
+          "category": "研究",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "publishedAt": "2026-12-10T00:00:00.000Z"
+        },
+        {
+          "id": "454c1a6080b4",
+          "title": "AlphaFold Kinome绘制细胞信号通路图",
+          "summary": "Google DeepMind称AlphaFold Kinome利用三维蛋白结构，绘制六个物种中细胞信号传递的图谱。",
+          "category": "研究",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "publishedAt": "2026-12-10T13:59:25.000Z"
+        },
+        {
+          "id": "9aaa3714ce73",
+          "title": "OpenAI与Moonshot合作加强暴力防范",
+          "summary": "OpenAI称与Moonshot合作强化ChatGPT防护，通过对话内警告和临时暂停账号帮助预防暴力相关危害。",
+          "category": "产品",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "publishedAt": "2026-12-09T18:00:00.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "items": [
@@ -568,101 +663,6 @@
           "source": "OpenAI",
           "url": "https://openai.com/business/customer-stories/intuit",
           "publishedAt": "2026-12-03T14:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "items": [
-        {
-          "id": "4bcb50a4fcf7",
-          "title": "云计算巨头发布首个开源万亿参数大模型",
-          "summary": "报道称，某云计算厂商发布首个开源大模型，参数规模达万亿级，推理速度达2200 Token/s，风格被指类似DeepSeek。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/514404.html",
-          "publishedAt": "2026-12-02T06:22:10.000Z"
-        },
-        {
-          "id": "b29cd02dde08",
-          "title": "OpenAI研究前沿推理模型的企业使用增长",
-          "summary": "OpenAI经济研究部门分析企业使用前沿推理模型的增长情况，以及不同岗位和能力下的使用差异。",
-          "category": "行业",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "publishedAt": "2026-12-02T20:00:00.000Z"
-        },
-        {
-          "id": "d2fdc11d0eb5",
-          "title": "Perplexity遭自主AI黑客攻击窃取令牌",
-          "summary": "报道称，Perplexity遭遇一起由开源工具Cairn驱动的自主AI黑客攻击，攻击者试图窃取令牌。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-          "publishedAt": "2026-12-02T19:29:16.000Z"
-        },
-        {
-          "id": "b2e297b851d6",
-          "title": "OpenAI向ChatGPT Plus推出Dots智能体",
-          "summary": "OpenAI将Dots智能体推向ChatGPT Plus用户，并更新移动端设计，新增Dots标签页。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-          "publishedAt": "2026-12-02T14:35:00.000Z"
-        },
-        {
-          "id": "48e73841b742",
-          "title": "AWS首次为Anthropic Claude提供本地部署",
-          "summary": "报道称，Claude成为AWS全托管AI Factories基础设施的选项，首次可部署到客户自有数据中心。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-          "publishedAt": "2026-12-02T14:00:00.000Z"
-        },
-        {
-          "id": "b63be8ae138d",
-          "title": "MolmoWeb 2：用强化学习推进开放视觉网页智能体",
-          "summary": "Hugging Face发布MolmoWeb 2，介绍其通过强化学习推进开放的视觉网页智能体能力。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/molmoweb2",
-          "publishedAt": "2026-12-02T15:59:23.000Z"
-        },
-        {
-          "id": "8d911eb36001",
-          "title": "EVA-Bench扩展多语言评测",
-          "summary": "Hugging Face介绍EVA-Bench多语言版本，探讨仅看英文分数所无法反映的评测差异。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "publishedAt": "2026-12-02T15:06:47.000Z"
-        },
-        {
-          "id": "c6b238ffc176",
-          "title": "英伟达GTC更新旗舰开源模型主攻编码与智能体",
-          "summary": "报道称，黄仁勋缺席GTC，英伟达仍发布开源新进展，旗舰开源模型更新，重点面向编码与智能体，并称明年将把72颗Rubin送入太空。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/514331.html",
-          "publishedAt": "2026-12-02T00:05:16.000Z"
-        },
-        {
-          "id": "1e64b36b869d",
-          "title": "OpenAI与Salesforce扩大合作接入ChatGPT",
-          "summary": "双方扩大合作，通过更新插件把销售、营销和营收运营工作流引入ChatGPT和Dots。",
-          "category": "产品",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "publishedAt": "2026-12-02T01:05:00.000Z"
-        },
-        {
-          "id": "cc755601990b",
-          "title": "Instagram打击未标注的逼真AI生成内容",
-          "summary": "Instagram表示，可能被误认为真实照片的AI生成内容必须带有AI披露标注。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-          "publishedAt": "2026-12-02T16:00:00.000Z"
         }
       ]
     }
