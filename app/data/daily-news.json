@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-10T14:48:37.323Z",
+  "updatedAt": "2026-12-11T15:39:46.291Z",
   "days": [
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "id": "756199f9b643",
+          "title": "国产触觉灵巧操作模型登顶四大榜单",
+          "summary": "量子位报道，一款国产触觉灵巧操作模型全栈开源，在四大榜单登顶，官方称其超越GPT-6 Astra与Fable 5.2，触觉训练数据量增长近10倍。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516393.html",
+          "publishedAt": "2026-12-10T08:54:39.000Z"
+        },
+        {
+          "id": "4009cd96dd72",
+          "title": "OpenAI与Ligo构建冷冻电镜评测基准",
+          "summary": "OpenAI称与Ligo Biosciences共建CryoAnalysisBench，用100项冷冻电镜任务测试AI，GPT-6.2 Astra在部分较简单分子结构上达到专家水平。",
+          "category": "研究",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "publishedAt": "2026-12-10T08:00:00.000Z"
+        },
+        {
+          "id": "c9e1fcbb1039",
+          "title": "斯坦福出题考机器人，清华系公司居首",
+          "summary": "量子位报道，斯坦福联合设计的评测难倒多款VLA模型，一家清华系公司以Agentic架构取得第一，报道称机器人任务表现因此不同。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516244.html",
+          "publishedAt": "2026-12-10T03:56:41.000Z"
+        },
+        {
+          "id": "454c1a6080b4",
+          "title": "AlphaFold Kinome绘制细胞信号通路图",
+          "summary": "Google DeepMind称AlphaFold Kinome利用三维蛋白结构，跨六个物种绘制细胞如何传递信号的图谱。",
+          "category": "研究",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "publishedAt": "2026-12-10T13:59:25.000Z"
+        },
+        {
+          "id": "7ece8811cec0",
+          "title": "谷歌更新SynthID检测器并推验证API",
+          "summary": "谷歌称SynthID Detector新增对C2PA内容凭证的核查，同时推出Verify AI API。",
+          "category": "产品",
+          "source": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "publishedAt": "2026-12-10T17:00:00.000Z"
+        },
+        {
+          "id": "11ef95ff670b",
+          "title": "Chrome中的Gemini可自动套用已存技能",
+          "summary": "谷歌称Chrome里的Gemini现可自动应用已保存的技能，用户还能对话创建技能，并在指令旁附加参考文件。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+          "publishedAt": "2026-12-10T18:49:39.000Z"
+        },
+        {
+          "id": "6aa30f785d4a",
+          "title": "DeepMind发布真实场景音频转写技术",
+          "summary": "Google DeepMind介绍一项面向真实环境音频的转写技术，官方称其准确且稳健。",
+          "category": "研究",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "publishedAt": "2026-12-10T17:06:40.000Z"
+        },
+        {
+          "id": "413991a54afc",
+          "title": "英伟达公开Nemotron模型背后的开放数据",
+          "summary": "Hugging Face发布文章，介绍支撑Nemotron系列模型的开放数据集。",
+          "category": "模型",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "publishedAt": "2026-12-10T19:15:09.000Z"
+        },
+        {
+          "id": "33270ab39ee3",
+          "title": "下一代Olmo模型用谷歌云TPU训练",
+          "summary": "Hugging Face介绍在Google Cloud TPU上训练下一代Olmo模型的工作。",
+          "category": "模型",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "publishedAt": "2026-12-10T15:05:52.000Z"
+        },
+        {
+          "id": "017c58d8b6d8",
+          "title": "谷歌工程师因AI发展节奏公开辞职",
+          "summary": "TechCrunch报道，在谷歌工作14年的工程师Jeff Klingner公开辞职，理由包括公司改变AI武器立场及AI开发节奏过于冒进。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "publishedAt": "2026-12-10T21:14:59.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "items": [
@@ -568,101 +663,6 @@
           "source": "OpenAI",
           "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
           "publishedAt": "2026-12-04T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "items": [
-        {
-          "id": "c86dc9c84cf7",
-          "title": "Molmo 3：开源视觉语言模型新增3D理解能力",
-          "summary": "Hugging Face发布Molmo 3，官方称其为开源视觉语言模型，新增3D理解与定位能力。",
-          "category": "模型",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/molmo3",
-          "publishedAt": "2026-12-03T15:55:32.000Z"
-        },
-        {
-          "id": "945434b71ed2",
-          "title": "OpenAI介绍对齐测量方法：静态评测、监控与审计",
-          "summary": "OpenAI发文说明其通过静态评测、训练与部署期间监控、对抗性审计三种方式测量对齐，并指出各方法的局限。",
-          "category": "研究",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/how-we-measure-alignment",
-          "publishedAt": "2026-12-03T12:00:00.000Z"
-        },
-        {
-          "id": "75e5dd0c4a7c",
-          "title": "Gemini API支持对话中途更新指令并保留缓存",
-          "summary": "Google在Gemini API中推出对话中途指令功能，可在保留提示缓存的同时更新系统指令和工具。",
-          "category": "产品",
-          "source": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "publishedAt": "2026-12-03T18:00:00.000Z"
-        },
-        {
-          "id": "b29cd02dde08",
-          "title": "OpenAI经济研究：前沿推理模型企业需求增长",
-          "summary": "OpenAI经济研究分析了企业对前沿推理模型的使用增长情况，以及不同岗位和能力间的使用差异。",
-          "category": "行业",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "publishedAt": "2026-12-02T20:00:00.000Z"
-        },
-        {
-          "id": "d2473b0fef1d",
-          "title": "报道称GPU租赁价格持稳，AI关键指标未转红",
-          "summary": "TechCrunch报道，受关注的GPU租赁价格保持稳定，算力市场正评估英伟达的状况。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-          "publishedAt": "2026-12-03T19:59:55.000Z"
-        },
-        {
-          "id": "cbe7fe7c43bf",
-          "title": "VisionPsy2：面向端侧视觉语言模型的亚1B探索",
-          "summary": "Hugging Face发布VisionPsy2，聚焦参数低于10亿的端侧视觉语言模型方向。",
-          "category": "模型",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "publishedAt": "2026-12-03T05:01:31.000Z"
-        },
-        {
-          "id": "8d911eb36001",
-          "title": "EVA-Bench扩展多语言，揭示英语分数盲区",
-          "summary": "Hugging Face发布EVA-Bench多语言版本，指出仅看英语评测分数无法反映其他语言表现。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "publishedAt": "2026-12-02T15:06:47.000Z"
-        },
-        {
-          "id": "65ef22593d54",
-          "title": "上海创智学院学生从零训练千亿级开源基模",
-          "summary": "量子位报道，上海创智学院一群学生从零训练出千亿级开源基础模型，跻身300B量级第一梯队。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/514531.html",
-          "publishedAt": "2026-12-03T04:59:37.000Z"
-        },
-        {
-          "id": "c0418426390d",
-          "title": "中国玩家做高阶AI数据，对标Mercor实现十倍增长",
-          "summary": "量子位报道，有中国团队对标估值200亿美元的Mercor做高阶数据业务，称实现10倍增长。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/514545.html",
-          "publishedAt": "2026-12-03T06:41:33.000Z"
-        },
-        {
-          "id": "4cb875fa8c03",
-          "title": "Intuit与OpenAI合作打造NightFalcon安全工具",
-          "summary": "OpenAI称NightFalcon结合Intuit业务上下文与其网络安全能力，可自动调查并指导修复。",
-          "category": "产品",
-          "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/intuit",
-          "publishedAt": "2026-12-03T14:00:00.000Z"
         }
       ]
     }
