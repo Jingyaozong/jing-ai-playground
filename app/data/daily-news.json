@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-11T15:39:46.291Z",
+  "updatedAt": "2026-12-12T15:02:34.233Z",
   "days": [
+    {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "id": "c530ccf18939",
+          "title": "OpenAI发布旗舰模型GPT-6.3 Astra",
+          "summary": "OpenAI宣布推出新旗舰模型GPT-6.3 Astra，官方称其面向最困难的工作任务。",
+          "category": "模型",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "publishedAt": "2026-12-11T19:00:00.000Z"
+        },
+        {
+          "id": "81c896ac2607",
+          "title": "国产AI视频模型实现24小时直播",
+          "summary": "量子位报道，国产AI视频模型SenseNova Realita实现24小时直播，称1分钟成本低于离线生成1秒。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516571.html",
+          "publishedAt": "2026-12-11T13:53:48.000Z"
+        },
+        {
+          "id": "d240c990a199",
+          "title": "传OpenAI解散数学团队",
+          "summary": "量子位报道称，OpenAI被曝解散数学团队，此前该团队曾冲击数学世纪猜想。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516523.html",
+          "publishedAt": "2026-12-11T05:29:48.000Z"
+        },
+        {
+          "id": "19bf654a4d1d",
+          "title": "MiniMax内部模型MIM向科研机构开放",
+          "summary": "MiniMax宣布内部模型MIM今起向科研机构分级开放，称部分前沿研究能力超出预期。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516558.html",
+          "publishedAt": "2026-12-11T10:59:39.000Z"
+        },
+        {
+          "id": "414b313db61f",
+          "title": "谷歌新版AlphaFold模型发布",
+          "summary": "量子位报道谷歌发布新版AlphaFold模型，并称其与DeepMind仍各自独立运作，同时发布两款语音模型。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516661.html",
+          "publishedAt": "2026-12-11T14:12:47.000Z"
+        },
+        {
+          "id": "3ba506ed22e3",
+          "title": "美官员探讨AI“软国有化”引安全审查难题",
+          "summary": "报道称美国官员正探索对AI的“软国有化”，但外籍身份、用药经历等或影响前沿研究者的安全许可。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+          "publishedAt": "2026-12-11T16:05:06.000Z"
+        },
+        {
+          "id": "614cdcfa2c6d",
+          "title": "AI agent Instinct推出自有应用",
+          "summary": "Instinct在将被移出WhatsApp前上线自有应用，报道称Twin等AI agent创业公司也面临类似情况。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "publishedAt": "2026-12-11T07:41:20.000Z"
+        },
+        {
+          "id": "34c9d7b5e73b",
+          "title": "DeepMind推工具缓解电网拥堵",
+          "summary": "Google DeepMind介绍CANOS-PST与CANOS-Switch，称可帮助电网运营方在毫秒级缓解拥堵。",
+          "category": "研究",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "publishedAt": "2026-12-11T14:59:34.000Z"
+        },
+        {
+          "id": "0df5e837f4b1",
+          "title": "网易有道CEO谈生产力AI起点",
+          "summary": "网易有道CEO周枫发表年终观察文章，主题为生产力AI的起点。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516554.html",
+          "publishedAt": "2026-12-11T08:36:54.000Z"
+        },
+        {
+          "id": "aea5c43edad2",
+          "title": "无问芯穹中标广东联通AI+PC项目",
+          "summary": "无问芯穹中标广东联通产互AI+PC项目，称将以端云协同全栈技术推进端侧智能落地。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516549.html",
+          "publishedAt": "2026-12-11T08:31:46.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "items": [
@@ -568,101 +663,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/12/515519.html",
           "publishedAt": "2026-12-05T09:13:19.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "items": [
-        {
-          "id": "5eca8860eaeb",
-          "title": "Qwen 4 发布：端侧运行的前沿智能",
-          "summary": "Hugging Face 上线 Qwen 4，称其为可在设备端运行的前沿智能模型。",
-          "category": "模型",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/qwen4",
-          "publishedAt": "2026-12-04T00:00:00.000Z"
-        },
-        {
-          "id": "4d233fcb8e86",
-          "title": "Hugging Face 上线边缘端物理 AI 模型 Ash",
-          "summary": "Hugging Face 发布 Ash，称其为面向边缘设备打造的领先物理 AI 模型。",
-          "category": "模型",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "publishedAt": "2026-12-04T15:30:06.000Z"
-        },
-        {
-          "id": "01d91e532b58",
-          "title": "Apollo 高管称 OpenAI 限制独立评测方",
-          "summary": "Apollo Research 高管表示，OpenAI 引入独立评测者的试点已出现抱怨，评测方受到限制。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-          "publishedAt": "2026-12-04T21:02:42.000Z"
-        },
-        {
-          "id": "8070e13f8298",
-          "title": "报道称 OpenAI 年化收入约 500 亿美元",
-          "summary": "报道称 OpenAI 年化收入约 500 亿美元，当季收入停滞，两款新前沿模型出现计费问题，广告收入或改善。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "publishedAt": "2026-12-05T00:14:47.000Z"
-        },
-        {
-          "id": "12278f0f23cd",
-          "title": "腾讯发布具身智能成果 Apexio-1.0",
-          "summary": "腾讯发布具身智能成果 Apexio-1.0，称认知成本降低 74%，长程任务成功率达 95%。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/514888.html",
-          "publishedAt": "2026-12-04T01:39:44.000Z"
-        },
-        {
-          "id": "10476ed510f2",
-          "title": "破壳机器人 Poke-Aurora 登顶具身实测榜",
-          "summary": "破壳机器人的 Poke-Aurora 在 Robocurve 具身模型实测榜登顶，为许华哲创业后的最新成果。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/514914.html",
-          "publishedAt": "2026-12-04T03:23:36.000Z"
-        },
-        {
-          "id": "4bb7d764de74",
-          "title": "报道称奥特曼与马斯克握手言和",
-          "summary": "报道称奥特曼与马斯克握手言和，Grok Build 重新获得全系 GPT-6 支持。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515018.html",
-          "publishedAt": "2026-12-04T06:37:47.000Z"
-        },
-        {
-          "id": "c95a5df57f22",
-          "title": "豆包推出可进通讯录的 AI 同事",
-          "summary": "豆包推出团队共用的 AI 同事，可进入通讯录并走审批流程，称其为团队共用的领先形态。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/514978.html",
-          "publishedAt": "2026-12-04T06:30:35.000Z"
-        },
-        {
-          "id": "5be1d72e7c0e",
-          "title": "报道称算力付费成 AI 失控主要障碍",
-          "summary": "报道称 AI 智能体难以无限制扩散的一个现实障碍，是寻找并支付其运行所需算力。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-          "publishedAt": "2026-12-04T13:00:00.000Z"
-        },
-        {
-          "id": "d5586bff1aad",
-          "title": "Sierra 用 Codex 两天完成三个月工作",
-          "summary": "OpenAI 称 Sierra 借助 Codex 搭建内部 AI 平台，两天完成原本三个月的工作量。",
-          "category": "工具",
-          "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "publishedAt": "2026-12-04T00:00:00.000Z"
         }
       ]
     }
