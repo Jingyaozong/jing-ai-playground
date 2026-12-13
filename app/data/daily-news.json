@@ -1,6 +1,74 @@
 {
-  "updatedAt": "2026-12-12T15:02:34.233Z",
+  "updatedAt": "2026-12-13T13:47:47.989Z",
   "days": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "id": "213784622328",
+          "title": "报道称OpenAI 11月营收未达多数目标",
+          "summary": "据报道，OpenAI在11月未能完成大部分营收目标，出现明显放缓。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "publishedAt": "2026-12-12T17:27:55.000Z"
+        },
+        {
+          "id": "fc7346e1d133",
+          "title": "前OpenAI与Anthropic安全员工推动立法",
+          "summary": "前OpenAI和Anthropic安全员工呼吁立法放缓前沿AI开发，称实验室内部竞争压力削弱了安全努力。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "publishedAt": "2026-12-12T18:00:00.000Z"
+        },
+        {
+          "id": "448c1ad557ea",
+          "title": "谷歌或暂停与数据标注公司Mercor合作",
+          "summary": "报道称谷歌可能已暂停与数据标注初创公司Mercor的合作，此事据称与有关其中国业务的指控无关。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "publishedAt": "2026-12-12T20:50:56.000Z"
+        },
+        {
+          "id": "61e4e3afd8d3",
+          "title": "Qwen-SVG可纯代码生成有声视频",
+          "summary": "量子位报道，Qwen-SVG能通过纯代码Coding生成带声音的视频。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516721.html",
+          "publishedAt": "2026-12-12T06:51:10.000Z"
+        },
+        {
+          "id": "5f9d92ab930b",
+          "title": "端侧智能瓶颈被指在“听懂”能力",
+          "summary": "文章认为从Token生产到应用，家庭AI的价值分水岭在“最后一米”，听懂正成为端侧智能首要瓶颈。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516705.html",
+          "publishedAt": "2026-12-12T02:52:20.000Z"
+        },
+        {
+          "id": "468b1eb0ee4e",
+          "title": "酷哇科技称机器人需养成物理直觉",
+          "summary": "酷哇科技在MEET2027上表示，通用大模型之外机器人还需“养成”物理直觉，以及时应对变化。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516713.html",
+          "publishedAt": "2026-12-12T04:21:43.000Z"
+        },
+        {
+          "id": "d4f1d55304ff",
+          "title": "京东Personal Agent打通生态闭环",
+          "summary": "量子位介绍京东Personal Agent已进化到能替用户尽孝，并打通了自家生态闭环。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516677.html",
+          "publishedAt": "2026-12-12T02:40:24.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "items": [
@@ -568,101 +636,6 @@
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
           "publishedAt": "2026-12-06T20:29:22.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "items": [
-        {
-          "id": "3654f615d478",
-          "title": "OpenAI称证伪四维光滑庞加莱猜想",
-          "summary": "OpenAI宣称通过两条技术路线寻找四维空间反例，证伪了四维光滑庞加莱猜想。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515507.html",
-          "publishedAt": "2026-12-05T09:05:18.000Z"
-        },
-        {
-          "id": "6c4f043797f3",
-          "title": "Anthropic公开Claude预训练loss曲线",
-          "summary": "Anthropic公开历代Claude训练底牌，报道称其烧掉的算力远低于预期。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515539.html",
-          "publishedAt": "2026-12-05T09:19:34.000Z"
-        },
-        {
-          "id": "ada3db766c6a",
-          "title": "国产开源15B模型达奥数金牌水平",
-          "summary": "MiniCPM5-15B-A2.5B开源发布，官方称奥数金牌正式进入15B模型时代，手机即可运行。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515458.html",
-          "publishedAt": "2026-12-05T07:43:14.000Z"
-        },
-        {
-          "id": "4d5ed2a08cb2",
-          "title": "DeepSeek改造为循环Transformer",
-          "summary": "研究将循环结构放入编码器，报道称4张GPU即可循环8轮，并探讨其实际效果。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515552.html",
-          "publishedAt": "2026-12-05T09:22:59.000Z"
-        },
-        {
-          "id": "bdb49b1ce2bc",
-          "title": "MSRA开源Agent框架性能胜官方Harness",
-          "summary": "MSRA推出全新开源Agent框架，报道称仅用一个bash就跑赢御三家的官方Harness。",
-          "category": "工具",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515599.html",
-          "publishedAt": "2026-12-06T04:13:24.000Z"
-        },
-        {
-          "id": "01d91e532b58",
-          "title": "Apollo高管称OpenAI限制独立评估者",
-          "summary": "Apollo Research高管表示，OpenAI在其实验室托管独立评估者的试点已引发抱怨。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-          "publishedAt": "2026-12-04T21:02:42.000Z"
-        },
-        {
-          "id": "4f74d0be6288",
-          "title": "OpenAI与Anthropic就密码学进展发联合声明",
-          "summary": "两家公司报告部分在线密码学存在弱点，支持加快采用未受影响的NIST后量子标准。",
-          "category": "行业",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "publishedAt": "2026-12-05T09:00:00.000Z"
-        },
-        {
-          "id": "5b5935909a68",
-          "title": "YouTube停止向纯AI曲目支付订阅分成",
-          "summary": "YouTube称将把“完全AI”曲目排除在订阅分成之外，但未下架或完全取消其变现。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-          "publishedAt": "2026-12-05T18:51:03.000Z"
-        },
-        {
-          "id": "8070e13f8298",
-          "title": "报道称OpenAI年化收入约500亿美元",
-          "summary": "报道称OpenAI年化收入约500亿美元，当季收入停滞，两款新前沿模型出现计费问题。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "publishedAt": "2026-12-05T00:14:47.000Z"
-        },
-        {
-          "id": "195b4d35c908",
-          "title": "武汉理工1999年Agent论文引关注",
-          "summary": "一篇上世纪国产Agent论文走红，满篇当今AI热词，报道称1999年就提出Agent需具备记忆。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515519.html",
-          "publishedAt": "2026-12-05T09:13:19.000Z"
         }
       ]
     }
