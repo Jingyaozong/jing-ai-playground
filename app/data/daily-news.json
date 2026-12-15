@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-14T14:48:33.398Z",
+  "updatedAt": "2026-12-15T19:48:13.838Z",
   "days": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "id": "6b2e7b3a5c37",
+          "title": "DeepMind 发布 Lyria 4 音乐生成模型",
+          "summary": "Google DeepMind 推出 Lyria 4，将音乐生成从单向创作扩展为与用户协同制作的新形态。",
+          "category": "模型",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "publishedAt": "2026-12-15T18:01:30.000Z"
+        },
+        {
+          "id": "472a13cd5b8a",
+          "title": "Google Flow 推出多镜头视频创作智能体",
+          "summary": "Google Flow 的创作智能体进入实验预览，面向 AI Ultra 用户，可在同一工作区把简报转化为完整的多镜头视频。",
+          "category": "产品",
+          "source": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "publishedAt": "2026-12-15T18:00:00.000Z"
+        },
+        {
+          "id": "eae2e5f8a619",
+          "title": "Gemini 4 助力科学家加速研究",
+          "summary": "Google DeepMind 介绍 Gemini 4 如何帮助科学家在量子物理、蛋白质生物学和科学模拟等领域加速发现。",
+          "category": "研究",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "publishedAt": "2026-12-15T17:53:30.000Z"
+        },
+        {
+          "id": "3681d10be001",
+          "title": "新数据揭示科学家实际如何使用 AI",
+          "summary": "Google、DeepMind 与 MIT FutureTech 的新研究显示，科学家借助 AI 节省时间并探索新问题。",
+          "category": "研究",
+          "source": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "publishedAt": "2026-12-15T15:00:00.000Z"
+        },
+        {
+          "id": "c5aed2515ead",
+          "title": "ATLAS 数据：AI 已触及近八成职业",
+          "summary": "Google 基于 6000 万次 AI 交互的数据称，AI 已涉及近五分之四的职业，但九成对话发生在工作之外。",
+          "category": "行业",
+          "source": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "publishedAt": "2026-12-15T14:00:00.000Z"
+        },
+        {
+          "id": "db0dc8bb8f48",
+          "title": "OpenAI 推出 Skydive 语音操控电脑",
+          "summary": "Skydive 可让 ChatGPT 实时查看并操作 Mac，用户可通过文字或语音指令引导其工作。",
+          "category": "产品",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive",
+          "publishedAt": "2026-12-14T18:00:00.000Z"
+        },
+        {
+          "id": "b9a90148188f",
+          "title": "Claude 支持在 iOS 和 Android 创建小组件",
+          "summary": "Claude 称用户只需描述想要的小组件，它便会自动生成，现已支持 iOS 和 Android。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "publishedAt": "2026-12-15T12:24:20.000Z"
+        },
+        {
+          "id": "444452028338",
+          "title": "阿里发布世界模型 HappyOyster 1.5",
+          "summary": "阿里巴巴发布新一代世界模型 HappyOyster 1.5，新增实时文本指令控制，报道称画面可 1 秒响应。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517377.html",
+          "publishedAt": "2026-12-15T09:41:45.000Z"
+        },
+        {
+          "id": "1e8315f87eba",
+          "title": "Diffusers.js 支持浏览器本地生成音视频",
+          "summary": "Hugging Face 推出 Diffusers.js，可在浏览器本地进行图像、视频和音乐生成。",
+          "category": "工具",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "publishedAt": "2026-12-15T00:00:00.000Z"
+        },
+        {
+          "id": "6043eb3673f2",
+          "title": "报道称英伟达暂停对华 AI 芯片出货",
+          "summary": "报道称英伟达暂停向中国出货多款 AI 芯片，尽管按现行美国出口管制规定这些芯片技术上允许销售。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "publishedAt": "2026-12-15T15:11:14.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "items": [
@@ -541,101 +636,6 @@
           "source": "Hugging Face",
           "url": "https://huggingface.co/blog/allenai/specter3",
           "publishedAt": "2026-12-08T20:06:21.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "items": [
-        {
-          "id": "f49b98fb3eb8",
-          "title": "GPT-6.3与Sonnet 5.6疑似提前曝光",
-          "summary": "报道称GPT-6.3和Sonnet 5.6两款基座模型双双偷跑，基础模型竞争持续升温，文中还提到87美元生成复杂3D作品。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515954.html",
-          "publishedAt": "2026-12-08T05:59:40.000Z"
-        },
-        {
-          "id": "06edc1701f38",
-          "title": "阿里视频模型HappyWan实测接近SOTA",
-          "summary": "报道称阿里视频模型合体首作HappyWan实测达准SOTA水平，支持45秒直出与70个全模态参考，由LibTV联合首发。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515917.html",
-          "publishedAt": "2026-12-08T02:51:50.000Z"
-        },
-        {
-          "id": "cf3c09445190",
-          "title": "OmAI发布端侧多模态决策模型VLX-Decide",
-          "summary": "OmAI联汇正式发布面向物理AI的端侧原生多模态模型VLX-Decide，官方称其构建完整的端侧通用大脑底座。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515914.html",
-          "publishedAt": "2026-12-08T02:50:12.000Z"
-        },
-        {
-          "id": "6dffcde38540",
-          "title": "讯飞医疗影像大模型登顶哈佛ReXrank",
-          "summary": "报道称讯飞医疗影像大模型在1万例未公开病例盲测中排名第一，登顶哈佛ReXrank，并探索影像云平台加大模型的运营模式。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515891.html",
-          "publishedAt": "2026-12-08T01:01:02.000Z"
-        },
-        {
-          "id": "25e08989eeb4",
-          "title": "报道称英伟达与中方监管秘密协议助中国AI追赶",
-          "summary": "报道称DeepSeek表示其2024年训练前沿大模型所用技术，涉及英伟达与中国政府之间的一项秘密协议。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-          "publishedAt": "2026-12-07T21:23:35.000Z"
-        },
-        {
-          "id": "0eef94f89e04",
-          "title": "OpenAI首席科学家称必须设定停止点",
-          "summary": "OpenAI首席科学家Jakub Pachocki表示最担心AI领域出现军备竞赛，认为不受约束的发展可能带来风险，必须确立停止点。",
-          "category": "行业",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-          "publishedAt": "2026-12-07T11:21:08.000Z"
-        },
-        {
-          "id": "e247d10d1448",
-          "title": "谷歌与Kaggle推出AI评测强化课程",
-          "summary": "谷歌宣布与Kaggle合作推出为期5天的AI Evaluation Intensive课程，目前报名已开放。",
-          "category": "研究",
-          "source": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-          "publishedAt": "2026-12-07T18:00:00.000Z"
-        },
-        {
-          "id": "1db277e961ee",
-          "title": "英伟达在NeurIPS开放模型供研究使用",
-          "summary": "英伟达在NeurIPS会议上向研究者提供可自行拥有和调整的开放模型，用于攻克各自领域的难题。",
-          "category": "模型",
-          "source": "NVIDIA Blog",
-          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-          "publishedAt": "2026-12-07T22:09:17.000Z"
-        },
-        {
-          "id": "93be3c001e0b",
-          "title": "Cohere更新开源转写模型并推出nano版",
-          "summary": "Cohere更新其开源语音转写模型，新增可清理语音的听写模式，同时发布nano小版本。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-          "publishedAt": "2026-12-07T14:00:00.000Z"
-        },
-        {
-          "id": "f4bbeef1469b",
-          "title": "Instinct与DoorDash合作推进智能体配送",
-          "summary": "报道称Instinct与DoorDash达成合作，尝试让AI智能体代为下单，为外卖配送引入更高程度的自动化。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-          "publishedAt": "2026-12-07T23:21:34.000Z"
         }
       ]
     }
