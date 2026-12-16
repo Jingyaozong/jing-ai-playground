@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-15T19:48:13.838Z",
+  "updatedAt": "2026-12-16T11:54:32.324Z",
   "days": [
     {
       "date": "2026-12-16",
       "items": [
         {
+          "id": "eecd25eb3c4a",
+          "title": "英伟达推出首个开放权重决策模型",
+          "summary": "报道称，英伟达发布其首个开放权重决策模型，成为又一家挑战 Jev 的公司。",
+          "category": "模型",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "publishedAt": "2026-12-15T21:34:10.000Z"
+        },
+        {
+          "id": "5efddc4eda89",
+          "title": "DeepMind 发布 Gemini Decision 2 决策模型",
+          "summary": "Google DeepMind 发布 Gemini Decision 2，官方称其为前沿决策模型。",
+          "category": "模型",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "publishedAt": "2026-12-15T09:55:26.000Z"
+        },
+        {
           "id": "6b2e7b3a5c37",
           "title": "DeepMind 发布 Lyria 4 音乐生成模型",
-          "summary": "Google DeepMind 推出 Lyria 4，将音乐生成从单向创作扩展为与用户协同制作的新形态。",
+          "summary": "Google DeepMind 发布 Lyria 4，官方称其将音乐生成推进到共同创作阶段。",
           "category": "模型",
           "source": "Google DeepMind",
           "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -15,57 +33,12 @@
         },
         {
           "id": "472a13cd5b8a",
-          "title": "Google Flow 推出多镜头视频创作智能体",
-          "summary": "Google Flow 的创作智能体进入实验预览，面向 AI Ultra 用户，可在同一工作区把简报转化为完整的多镜头视频。",
+          "title": "Google Flow 创意代理进入实验预览",
+          "summary": "Google Flow 的创意代理面向 AI Ultra 进入实验预览，官方称可在同一工作区把简报变成多镜头视频。",
           "category": "产品",
           "source": "Google AI",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
           "publishedAt": "2026-12-15T18:00:00.000Z"
-        },
-        {
-          "id": "eae2e5f8a619",
-          "title": "Gemini 4 助力科学家加速研究",
-          "summary": "Google DeepMind 介绍 Gemini 4 如何帮助科学家在量子物理、蛋白质生物学和科学模拟等领域加速发现。",
-          "category": "研究",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-          "publishedAt": "2026-12-15T17:53:30.000Z"
-        },
-        {
-          "id": "3681d10be001",
-          "title": "新数据揭示科学家实际如何使用 AI",
-          "summary": "Google、DeepMind 与 MIT FutureTech 的新研究显示，科学家借助 AI 节省时间并探索新问题。",
-          "category": "研究",
-          "source": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-          "publishedAt": "2026-12-15T15:00:00.000Z"
-        },
-        {
-          "id": "c5aed2515ead",
-          "title": "ATLAS 数据：AI 已触及近八成职业",
-          "summary": "Google 基于 6000 万次 AI 交互的数据称，AI 已涉及近五分之四的职业，但九成对话发生在工作之外。",
-          "category": "行业",
-          "source": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-          "publishedAt": "2026-12-15T14:00:00.000Z"
-        },
-        {
-          "id": "db0dc8bb8f48",
-          "title": "OpenAI 推出 Skydive 语音操控电脑",
-          "summary": "Skydive 可让 ChatGPT 实时查看并操作 Mac，用户可通过文字或语音指令引导其工作。",
-          "category": "产品",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/meet-skydive",
-          "publishedAt": "2026-12-14T18:00:00.000Z"
-        },
-        {
-          "id": "b9a90148188f",
-          "title": "Claude 支持在 iOS 和 Android 创建小组件",
-          "summary": "Claude 称用户只需描述想要的小组件，它便会自动生成，现已支持 iOS 和 Android。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-          "publishedAt": "2026-12-15T12:24:20.000Z"
         },
         {
           "id": "444452028338",
@@ -77,18 +50,45 @@
           "publishedAt": "2026-12-15T09:41:45.000Z"
         },
         {
-          "id": "1e8315f87eba",
-          "title": "Diffusers.js 支持浏览器本地生成音视频",
-          "summary": "Hugging Face 推出 Diffusers.js，可在浏览器本地进行图像、视频和音乐生成。",
-          "category": "工具",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/diffusersjs",
-          "publishedAt": "2026-12-15T00:00:00.000Z"
+          "id": "3c95f633be4c",
+          "title": "商汤 Flash 模型用代码重建卢浮宫",
+          "summary": "量子位报道，商汤 SenseNova 6.9 Flash 模型用代码重建了整个卢浮宫。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517454.html",
+          "publishedAt": "2026-12-15T13:06:02.000Z"
+        },
+        {
+          "id": "efb8d0597200",
+          "title": "新型网络攻击瞄准编程代理",
+          "summary": "报道称，一种新型攻击通过篡改目标配置文件实施，而 AI 代理每次启动会话都会读取这些文件。",
+          "category": "研究",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "publishedAt": "2026-12-15T20:49:47.000Z"
+        },
+        {
+          "id": "e86aae62215a",
+          "title": "OpenAI 用 GPT-6 Cyber 评估漏洞",
+          "summary": "OpenAI 称使用 GPT-6 Cyber 和动态怪异机器编程评估 NGINX HTTP/2 漏洞，部分缺陷可能比此前认为更易利用。",
+          "category": "研究",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "publishedAt": "2026-12-15T18:00:00.000Z"
+        },
+        {
+          "id": "806193fe1593",
+          "title": "OpenAI 安全审计方 Goodfire 融资 2 亿美元",
+          "summary": "报道称，OpenAI 聘请的安全审计公司之一 Goodfire 以 21 亿美元估值融资 2 亿美元。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "publishedAt": "2026-12-15T23:35:00.000Z"
         },
         {
           "id": "6043eb3673f2",
-          "title": "报道称英伟达暂停对华 AI 芯片出货",
-          "summary": "报道称英伟达暂停向中国出货多款 AI 芯片，尽管按现行美国出口管制规定这些芯片技术上允许销售。",
+          "title": "英伟达据报暂停对华 AI 芯片出货",
+          "summary": "报道称，尽管现行美国出口管制允许销售，英伟达仍暂停向中国出货多款 AI 芯片。",
           "category": "行业",
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
