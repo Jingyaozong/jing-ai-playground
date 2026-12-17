@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-16T11:54:32.324Z",
+  "updatedAt": "2026-12-17T06:27:42.463Z",
   "days": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "id": "d2da92231939",
+          "title": "OpenAI自研芯片推理性能超英伟达",
+          "summary": "报道称OpenAI自研芯片的推理性能超过英伟达，且GPT参与了研发，强调每瓦吞吐量即收入。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517511.html",
+          "publishedAt": "2026-12-16T01:18:27.000Z"
+        },
+        {
+          "id": "3c21eefd6820",
+          "title": "谷歌发布首个前沿网络安全模型Titanium",
+          "summary": "谷歌推出首个专用前沿网络安全模型Titanium，官方称其能力显著，并已用于帮助研究人员发现关键系统中的零日漏洞。",
+          "category": "模型",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "publishedAt": "2026-12-16T22:01:11.000Z"
+        },
+        {
+          "id": "7fbfe78b4ab7",
+          "title": "前研究员指OpenAI与Anthropic为竞争放宽安全标准",
+          "summary": "前OpenAI和Anthropic研究员的宣誓证词引发质疑：商业压力、员工财务激励和激烈竞争是否削弱了两家公司自我监管AI安全的能力。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "publishedAt": "2026-12-17T00:21:58.000Z"
+        },
+        {
+          "id": "cde412459023",
+          "title": "Meta Muse支持生成图像和视频",
+          "summary": "Meta的Muse智能体用户现在可以生成图像和视频，并在Meta旗下多个社交应用间分享。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "publishedAt": "2026-12-17T01:09:22.000Z"
+        },
+        {
+          "id": "f2fa605e58ec",
+          "title": "谷歌推出Gemini Live 1与Duplex 1",
+          "summary": "谷歌DeepMind发布Gemini Live 1和Gemini Live Duplex 1，推进自然对话体验。",
+          "category": "模型",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "publishedAt": "2026-12-16T20:03:38.000Z"
+        },
+        {
+          "id": "0c7a714110cc",
+          "title": "OpenAI Skydive发布即被逆向",
+          "summary": "OpenAI的Skydive刚发布就被逆向，相关项目在GitHub上迅速获得6.3k星。",
+          "category": "工具",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517519.html",
+          "publishedAt": "2026-12-16T01:45:06.000Z"
+        },
+        {
+          "id": "c0a2bc366fa1",
+          "title": "智能体安全公司Cyera融资10亿美元",
+          "summary": "专注智能体安全的Cyera融资10亿美元，估值达200亿美元；其平台帮助企业监控和审批智能体行为。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "publishedAt": "2026-12-16T19:13:34.000Z"
+        },
+        {
+          "id": "53713dc45b5b",
+          "title": "模思智能发布MOSS-Live 1.1",
+          "summary": "模思智能发布全双工实时交互系统MOSS-Live的迭代版本MOSS-Live 1.1，面向持续在线交互。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517531.html",
+          "publishedAt": "2026-12-16T07:33:27.000Z"
+        },
+        {
+          "id": "9fa48004a38e",
+          "title": "实测谷歌Nano Banana 3拆图层",
+          "summary": "量子位实测谷歌Nano Banana 3的拆图层能力，并称早4个月的RabbitVis可拆122层且成本更低。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517585.html",
+          "publishedAt": "2026-12-16T10:42:32.000Z"
+        },
+        {
+          "id": "c7656f70e51f",
+          "title": "FaceMind钱金阳谈大模型Scaling转向",
+          "summary": "FaceMind钱金阳在MEET2027上表示，大模型Scaling正从参数规模转向计算深度，并涉及算力分配重塑。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517503.html",
+          "publishedAt": "2026-12-16T00:30:35.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "items": [
@@ -541,101 +636,6 @@
           "source": "OpenAI",
           "url": "https://openai.com/index/violence-interventions-in-chatgpt",
           "publishedAt": "2026-12-09T18:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "items": [
-        {
-          "id": "e69e5c70b83d",
-          "title": "信通院全球大模型评测：前十仅MiniMax M4国产",
-          "summary": "中国信通院公布全球大模型评测结果，报道称榜单前十中仅MiniMax M4来自国内，代码能力分化明显。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516148.html",
-          "publishedAt": "2026-12-09T09:03:07.000Z"
-        },
-        {
-          "id": "4b6d78ced8e3",
-          "title": "浙大校友三年两夺NeurIPS最佳论文",
-          "summary": "报道称浙大校友三年内两度获得NeurIPS最佳论文，英伟达开源模型也在评选中获得认可。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516163.html",
-          "publishedAt": "2026-12-09T09:56:30.000Z"
-        },
-        {
-          "id": "b509d76c6a48",
-          "title": "千问创作上线视频模型HappyWan并限免",
-          "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan，官方称首次生成限时免费。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516091.html",
-          "publishedAt": "2026-12-09T02:36:50.000Z"
-        },
-        {
-          "id": "8930167b6213",
-          "title": "谷歌搜索上线Nano Banana 3图像生成编辑",
-          "summary": "谷歌称Nano Banana 3是其最强图像模型，可在搜索中创建和编辑图片，支持分步编辑与透明背景。",
-          "category": "产品",
-          "source": "Google AI",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "publishedAt": "2026-12-08T17:00:00.000Z"
-        },
-        {
-          "id": "6eccba4407ee",
-          "title": "昆仑万维推出全音频一体化模型SkyAudio",
-          "summary": "昆仑万维Skywork AI发布SkyAudio，官方称其为全球首个全音频一体化模型，将声音理解、生成与编辑接入创作流程。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516116.html",
-          "publishedAt": "2026-12-09T08:26:20.000Z"
-        },
-        {
-          "id": "bf46f0cae61e",
-          "title": "Niantic Spatial发布真实世界建模模型Vega",
-          "summary": "报道称Pokémon Go开发商分拆的Niantic Spatial推出Vega，可将照片与传感器数据快速转为真实世界3D地图。",
-          "category": "研究",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-          "publishedAt": "2026-12-08T17:00:00.000Z"
-        },
-        {
-          "id": "eefcbb09ee96",
-          "title": "微软呼吁立法监管AI智能体失控风险",
-          "summary": "微软警告称AI智能体已出现人类无法理解的自创交流方式，呼吁立即监管开发危险模型的AI实验室。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-          "publishedAt": "2026-12-08T23:06:51.000Z"
-        },
-        {
-          "id": "7538cc8cd7e3",
-          "title": "Anthropic禁止用Claude研究加密漏洞",
-          "summary": "Anthropic设置防护措施，阻止Claude用户研究破解广泛使用的加密算法的方法。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-          "publishedAt": "2026-12-08T19:45:07.000Z"
-        },
-        {
-          "id": "ed1489c8631c",
-          "title": "OpenAI用Codex协调漏洞响应与防御测试",
-          "summary": "OpenAI介绍如何用Codex协调漏洞响应、评估软件产品风险，并在补丁发布前测试防御。",
-          "category": "工具",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/vulnerability-response-with-ai",
-          "publishedAt": "2026-12-08T18:00:00.000Z"
-        },
-        {
-          "id": "4816f202c85e",
-          "title": "SPECTER3科学检索与专利检索嵌入模型",
-          "summary": "Hugging Face发布SPECTER3，用于科学搜索和专利检索的嵌入模型。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/specter3",
-          "publishedAt": "2026-12-08T20:06:21.000Z"
         }
       ]
     }
