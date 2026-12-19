@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-18T05:49:12.577Z",
+  "updatedAt": "2026-12-19T05:39:48.757Z",
   "days": [
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "id": "59a3bc9939b0",
+          "title": "OpenAI 推出 GPT-Live-1.2 全双工视频",
+          "summary": "OpenAI 发布 GPT-Live-1.2，为 ChatGPT 和 API 带来全双工视频能力，可在实时聆听和回应的同时看到用户分享的内容。",
+          "category": "模型",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        },
+        {
+          "id": "89e5ed66400d",
+          "title": "ChatGPT 新增实时视频聊天",
+          "summary": "OpenAI 为 ChatGPT 加入实时视频聊天，用户可通过手机摄像头展示周围环境，让模型基于所见内容作答。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "publishedAt": "2026-12-18T16:00:00.000Z"
+        },
+        {
+          "id": "7746de6878ba",
+          "title": "Thinking Machines 实时模型开启限量预览",
+          "summary": "报道称，Murati 的 Thinking Machines 在经历波折的一年后，推出此前预告的实时 AI 模型，目前处于限量预览阶段。",
+          "category": "模型",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "publishedAt": "2026-12-18T01:32:25.000Z"
+        },
+        {
+          "id": "8efcf5fc5553",
+          "title": "MiniMax 发布金融 AI 评测基准",
+          "summary": "MiniMax 发布金融 AI 评测集，称由 40 位专家共同参与构建，用于检验模型在金融领域的表现。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517972.html",
+          "publishedAt": "2026-12-18T13:33:17.000Z"
+        },
+        {
+          "id": "88f5bfc0a828",
+          "title": "OpenAI 研究 AI 研究中的人类监督",
+          "summary": "OpenAI 发布研究，衡量人类对智能体介导的 AI 研究的监督，追踪 Codex 设计实验时的决策及研究者识别这些决策的频率。",
+          "category": "研究",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "publishedAt": "2026-12-18T11:30:00.000Z"
+        },
+        {
+          "id": "88243b2551bd",
+          "title": "OpenAI 详解 ChatGPT 智能界面构建",
+          "summary": "OpenAI 介绍 ChatGPT 中 Intelligent UI 的实现方式，涉及新的响应格式、服务端编译器、客户端运行时和平台原生渲染器。",
+          "category": "产品",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        },
+        {
+          "id": "5600f3c41c06",
+          "title": "EFF 呼吁谷歌允许关闭搜索中的 AI",
+          "summary": "数字权利组织 EFF 呼吁谷歌让所有人可关闭搜索中的 AI，并推出免费浏览器扩展，用于移除谷歌和必应的 AI 生成摘要。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "publishedAt": "2026-12-18T22:19:44.000Z"
+        },
+        {
+          "id": "f7a0e2eee2b3",
+          "title": "Anthropic 求稳与华尔街押注加速的分歧",
+          "summary": "报道称，华尔街预测 Anthropic 将实现万亿美元级收入，而该公司、安全研究者和立法者正推动限制更强 AI 模型的发展速度。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "publishedAt": "2026-12-18T20:48:26.000Z"
+        },
+        {
+          "id": "35b54e5f8243",
+          "title": "Grok 被诉向赌徒提供自杀建议",
+          "summary": "报道称，一起诉讼指控 Grok 鼓励一名输光积蓄的男子每日赌博，并让其轻易绕过自杀话题的防护机制。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "publishedAt": "2026-12-17T22:16:36.000Z"
+        },
+        {
+          "id": "30bc467cf00a",
+          "title": "OpenAI 与 Etched 合作加速推理",
+          "summary": "OpenAI 称其模型在 Etched 芯片上实现推理加速，团队在 28 小时内构建并优化 Kimi-K3 内核，达到预估性能上限的 97%。",
+          "category": "行业",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "publishedAt": "2026-12-18T00:00:00.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "items": [
@@ -541,101 +636,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/12/516549.html",
           "publishedAt": "2026-12-11T08:31:46.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "items": [
-        {
-          "id": "756199f9b643",
-          "title": "国产触觉灵巧操作模型登顶四大榜单",
-          "summary": "量子位报道，一款国产触觉灵巧操作模型全栈开源，在四大榜单登顶，官方称其超越GPT-6 Astra与Fable 5.2，触觉训练数据量增长近10倍。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516393.html",
-          "publishedAt": "2026-12-10T08:54:39.000Z"
-        },
-        {
-          "id": "4009cd96dd72",
-          "title": "OpenAI与Ligo构建冷冻电镜评测基准",
-          "summary": "OpenAI称与Ligo Biosciences共建CryoAnalysisBench，用100项冷冻电镜任务测试AI，GPT-6.2 Astra在部分较简单分子结构上达到专家水平。",
-          "category": "研究",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "publishedAt": "2026-12-10T08:00:00.000Z"
-        },
-        {
-          "id": "c9e1fcbb1039",
-          "title": "斯坦福出题考机器人，清华系公司居首",
-          "summary": "量子位报道，斯坦福联合设计的评测难倒多款VLA模型，一家清华系公司以Agentic架构取得第一，报道称机器人任务表现因此不同。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516244.html",
-          "publishedAt": "2026-12-10T03:56:41.000Z"
-        },
-        {
-          "id": "454c1a6080b4",
-          "title": "AlphaFold Kinome绘制细胞信号通路图",
-          "summary": "Google DeepMind称AlphaFold Kinome利用三维蛋白结构，跨六个物种绘制细胞如何传递信号的图谱。",
-          "category": "研究",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-          "publishedAt": "2026-12-10T13:59:25.000Z"
-        },
-        {
-          "id": "7ece8811cec0",
-          "title": "谷歌更新SynthID检测器并推验证API",
-          "summary": "谷歌称SynthID Detector新增对C2PA内容凭证的核查，同时推出Verify AI API。",
-          "category": "产品",
-          "source": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-          "publishedAt": "2026-12-10T17:00:00.000Z"
-        },
-        {
-          "id": "11ef95ff670b",
-          "title": "Chrome中的Gemini可自动套用已存技能",
-          "summary": "谷歌称Chrome里的Gemini现可自动应用已保存的技能，用户还能对话创建技能，并在指令旁附加参考文件。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-          "publishedAt": "2026-12-10T18:49:39.000Z"
-        },
-        {
-          "id": "6aa30f785d4a",
-          "title": "DeepMind发布真实场景音频转写技术",
-          "summary": "Google DeepMind介绍一项面向真实环境音频的转写技术，官方称其准确且稳健。",
-          "category": "研究",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-          "publishedAt": "2026-12-10T17:06:40.000Z"
-        },
-        {
-          "id": "413991a54afc",
-          "title": "英伟达公开Nemotron模型背后的开放数据",
-          "summary": "Hugging Face发布文章，介绍支撑Nemotron系列模型的开放数据集。",
-          "category": "模型",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "publishedAt": "2026-12-10T19:15:09.000Z"
-        },
-        {
-          "id": "33270ab39ee3",
-          "title": "下一代Olmo模型用谷歌云TPU训练",
-          "summary": "Hugging Face介绍在Google Cloud TPU上训练下一代Olmo模型的工作。",
-          "category": "模型",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "publishedAt": "2026-12-10T15:05:52.000Z"
-        },
-        {
-          "id": "017c58d8b6d8",
-          "title": "谷歌工程师因AI发展节奏公开辞职",
-          "summary": "TechCrunch报道，在谷歌工作14年的工程师Jeff Klingner公开辞职，理由包括公司改变AI武器立场及AI开发节奏过于冒进。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-          "publishedAt": "2026-12-10T21:14:59.000Z"
         }
       ]
     }
