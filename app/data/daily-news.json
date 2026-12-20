@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-19T05:39:48.757Z",
+  "updatedAt": "2026-12-20T05:32:15.510Z",
   "days": [
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "id": "76dc10d40f2d",
+          "title": "谷歌发布新一代Gemini，主打并行开发",
+          "summary": "报道称谷歌发布新一代Gemini，面向并行开发场景，并称编程成本大幅下降。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517989.html",
+          "publishedAt": "2026-12-19T00:38:55.000Z"
+        },
+        {
+          "id": "b1c03b9bed69",
+          "title": "陶哲轩用35页解释AI五页证明",
+          "summary": "报道称菲尔兹奖得主陶哲轩一天连发3篇论文，用35页解释AI给出的五页证明，并讨论数学论文价值。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517995.html",
+          "publishedAt": "2026-12-19T00:44:48.000Z"
+        },
+        {
+          "id": "dee0a60b2519",
+          "title": "Anthropic限制AI研究引竞争争议",
+          "summary": "报道称Anthropic限制AI研究，引发其是为安全还是削弱竞争对手的讨论；Anthropic称该做法预计不受欢迎。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "publishedAt": "2026-12-19T20:05:57.000Z"
+        },
+        {
+          "id": "f7a0e2eee2b3",
+          "title": "Anthropic放缓开发与华尔街加速预期相悖",
+          "summary": "报道称Anthropic、安全研究者和议员推动限制AI开发速度，而华尔街仍预计其收入可达万亿美元。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "publishedAt": "2026-12-18T20:48:26.000Z"
+        },
+        {
+          "id": "5600f3c41c06",
+          "title": "EFF呼吁谷歌允许关闭搜索AI",
+          "summary": "数字权利组织EFF呼吁谷歌让用户关闭搜索中的AI，并推出可移除谷歌和必应AI摘要的免费浏览器扩展。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "publishedAt": "2026-12-18T22:19:44.000Z"
+        },
+        {
+          "id": "eea2e5520836",
+          "title": "FAA吹哨人称AI部署令空管困惑",
+          "summary": "一名FAA空管人员称，SMART系统仓促整合让同事“困惑和沮丧”。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "publishedAt": "2026-12-19T20:43:28.000Z"
+        },
+        {
+          "id": "c50fa09f8278",
+          "title": "GPT-6.3 Astra被称能听声修车",
+          "summary": "报道称GPT-6.3 Astra学会汽修，能通过声音判断问题，并称AI可推测未拍到的内容。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518009.html",
+          "publishedAt": "2026-12-19T15:56:44.000Z"
+        },
+        {
+          "id": "3005dde8875e",
+          "title": "AI推动生物工程走向可编程时代",
+          "summary": "分子之心张德强在MEET2027演讲中称，生命科学正从结构预测走向功能设计，迎来关键跃迁。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517993.html",
+          "publishedAt": "2026-12-19T00:48:24.000Z"
+        },
+        {
+          "id": "d28fc1877bc1",
+          "title": "a16z投资人称不必恐惧AI安全末日",
+          "summary": "a16z投资人Martin Casado表示，AI虽有诸多令他担忧之处，但网络安全并非其恐惧来源。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "publishedAt": "2026-12-18T23:43:27.000Z"
+        },
+        {
+          "id": "ee19b82cd6a2",
+          "title": "A社CEO称本可少赚数十亿美元",
+          "summary": "报道称A社CEO表示本可“血洗AI圈”，但选择克制，少赚数十亿美元。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517999.html",
+          "publishedAt": "2026-12-19T07:39:59.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "items": [
@@ -541,101 +636,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/12/516677.html",
           "publishedAt": "2026-12-12T02:40:24.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "items": [
-        {
-          "id": "c530ccf18939",
-          "title": "OpenAI发布旗舰模型GPT-6.3 Astra",
-          "summary": "OpenAI宣布推出新旗舰模型GPT-6.3 Astra，官方称其面向最困难的工作任务。",
-          "category": "模型",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "publishedAt": "2026-12-11T19:00:00.000Z"
-        },
-        {
-          "id": "81c896ac2607",
-          "title": "国产AI视频模型实现24小时直播",
-          "summary": "量子位报道，国产AI视频模型SenseNova Realita实现24小时直播，称1分钟成本低于离线生成1秒。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516571.html",
-          "publishedAt": "2026-12-11T13:53:48.000Z"
-        },
-        {
-          "id": "d240c990a199",
-          "title": "传OpenAI解散数学团队",
-          "summary": "量子位报道称，OpenAI被曝解散数学团队，此前该团队曾冲击数学世纪猜想。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516523.html",
-          "publishedAt": "2026-12-11T05:29:48.000Z"
-        },
-        {
-          "id": "19bf654a4d1d",
-          "title": "MiniMax内部模型MIM向科研机构开放",
-          "summary": "MiniMax宣布内部模型MIM今起向科研机构分级开放，称部分前沿研究能力超出预期。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516558.html",
-          "publishedAt": "2026-12-11T10:59:39.000Z"
-        },
-        {
-          "id": "414b313db61f",
-          "title": "谷歌新版AlphaFold模型发布",
-          "summary": "量子位报道谷歌发布新版AlphaFold模型，并称其与DeepMind仍各自独立运作，同时发布两款语音模型。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516661.html",
-          "publishedAt": "2026-12-11T14:12:47.000Z"
-        },
-        {
-          "id": "3ba506ed22e3",
-          "title": "美官员探讨AI“软国有化”引安全审查难题",
-          "summary": "报道称美国官员正探索对AI的“软国有化”，但外籍身份、用药经历等或影响前沿研究者的安全许可。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-          "publishedAt": "2026-12-11T16:05:06.000Z"
-        },
-        {
-          "id": "614cdcfa2c6d",
-          "title": "AI agent Instinct推出自有应用",
-          "summary": "Instinct在将被移出WhatsApp前上线自有应用，报道称Twin等AI agent创业公司也面临类似情况。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-          "publishedAt": "2026-12-11T07:41:20.000Z"
-        },
-        {
-          "id": "34c9d7b5e73b",
-          "title": "DeepMind推工具缓解电网拥堵",
-          "summary": "Google DeepMind介绍CANOS-PST与CANOS-Switch，称可帮助电网运营方在毫秒级缓解拥堵。",
-          "category": "研究",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-          "publishedAt": "2026-12-11T14:59:34.000Z"
-        },
-        {
-          "id": "0df5e837f4b1",
-          "title": "网易有道CEO谈生产力AI起点",
-          "summary": "网易有道CEO周枫发表年终观察文章，主题为生产力AI的起点。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516554.html",
-          "publishedAt": "2026-12-11T08:36:54.000Z"
-        },
-        {
-          "id": "aea5c43edad2",
-          "title": "无问芯穹中标广东联通AI+PC项目",
-          "summary": "无问芯穹中标广东联通产互AI+PC项目，称将以端云协同全栈技术推进端侧智能落地。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516549.html",
-          "publishedAt": "2026-12-11T08:31:46.000Z"
         }
       ]
     }
