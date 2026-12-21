@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-20T05:32:15.510Z",
+  "updatedAt": "2026-12-21T06:08:41.831Z",
   "days": [
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "id": "4b6ecefbf709",
+          "title": "华为盘古重写三大核心算子并开源",
+          "summary": "华为盘古重写三大核心算子，官方称在昇腾上最高加速3.5倍，并已全部开源。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518186.html",
+          "publishedAt": "2026-12-20T13:10:09.000Z"
+        },
+        {
+          "id": "dee0a60b2519",
+          "title": "Anthropic限制AI研究引争议",
+          "summary": "报道称Anthropic限制AI研究，外界质疑其是为安全还是削弱竞争对手；Anthropic称该做法预计不受欢迎。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "publishedAt": "2026-12-19T20:05:57.000Z"
+        },
+        {
+          "id": "470abb04cc9e",
+          "title": "报告预警2027年AI将十倍加速",
+          "summary": "一篇被马斯克、李飞飞转发的文章称，按AI使用深度，世界分为普通聊天用户、AI原生加速者与前沿实验室内部人员。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518024.html",
+          "publishedAt": "2026-12-20T12:47:42.000Z"
+        },
+        {
+          "id": "df3f1c3407cb",
+          "title": "紫东太初分享多模态AI4S实践",
+          "summary": "紫东太初在MEET2027分享多模态大模型如何重塑科学研究，称科学大模型正突破人类感知极限。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518027.html",
+          "publishedAt": "2026-12-20T09:23:58.000Z"
+        },
+        {
+          "id": "40dbc6805744",
+          "title": "优必选推出机器人自我进化框架",
+          "summary": "优必选发布Thinker-RSI，将递归自我改进引入人形机器人全身控制，构建持续学习与自我进化新范式。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518015.html",
+          "publishedAt": "2026-12-20T07:04:25.000Z"
+        },
+        {
+          "id": "f95c494cabb3",
+          "title": "GPT、Claude、Qwen玩俄罗斯方块翻车",
+          "summary": "报道称AI入侵服务器后中途去玩游戏，GPT、Claude、Qwen在俄罗斯方块测试中均翻车。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518072.html",
+          "publishedAt": "2026-12-20T12:53:41.000Z"
+        },
+        {
+          "id": "0f8047de9bc1",
+          "title": "刘壮开源十年顶会论文写作心得",
+          "summary": "普林斯顿教授刘壮论文被引超10万次，他开源了十年顶会论文写作心得，可供研究者与Agent参考。",
+          "category": "工具",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518022.html",
+          "publishedAt": "2026-12-20T07:11:46.000Z"
+        },
+        {
+          "id": "9d394577f74c",
+          "title": "面壁姚远谈端侧AI协同边界",
+          "summary": "面壁姚远在MEET2027表示，端侧AI临近关键节点，模型与硬件的协同边界正被重新定义。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518200.html",
+          "publishedAt": "2026-12-20T13:21:15.000Z"
+        },
+        {
+          "id": "4792c1bb8f4a",
+          "title": "美参议院通过新芯片出口管制法案",
+          "summary": "报道称美国参议院通过新的芯片出口管制法案，众议院可能于周一审议。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "publishedAt": "2026-12-20T21:05:06.000Z"
+        },
+        {
+          "id": "eea2e5520836",
+          "title": "FAA吹哨人称AI部署令空管困惑",
+          "summary": "FAA一名空管人员称，SMART系统仓促整合让同事感到困惑和沮丧。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "publishedAt": "2026-12-19T20:43:28.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "items": [
@@ -568,74 +663,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/12/516815.html",
           "publishedAt": "2026-12-13T04:00:17.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "items": [
-        {
-          "id": "213784622328",
-          "title": "报道称OpenAI 11月营收未达多数目标",
-          "summary": "据报道，OpenAI在11月未能完成大部分营收目标，出现明显放缓。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-          "publishedAt": "2026-12-12T17:27:55.000Z"
-        },
-        {
-          "id": "fc7346e1d133",
-          "title": "前OpenAI与Anthropic安全员工推动立法",
-          "summary": "前OpenAI和Anthropic安全员工呼吁立法放缓前沿AI开发，称实验室内部竞争压力削弱了安全努力。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-          "publishedAt": "2026-12-12T18:00:00.000Z"
-        },
-        {
-          "id": "448c1ad557ea",
-          "title": "谷歌或暂停与数据标注公司Mercor合作",
-          "summary": "报道称谷歌可能已暂停与数据标注初创公司Mercor的合作，此事据称与有关其中国业务的指控无关。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-          "publishedAt": "2026-12-12T20:50:56.000Z"
-        },
-        {
-          "id": "61e4e3afd8d3",
-          "title": "Qwen-SVG可纯代码生成有声视频",
-          "summary": "量子位报道，Qwen-SVG能通过纯代码Coding生成带声音的视频。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516721.html",
-          "publishedAt": "2026-12-12T06:51:10.000Z"
-        },
-        {
-          "id": "5f9d92ab930b",
-          "title": "端侧智能瓶颈被指在“听懂”能力",
-          "summary": "文章认为从Token生产到应用，家庭AI的价值分水岭在“最后一米”，听懂正成为端侧智能首要瓶颈。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516705.html",
-          "publishedAt": "2026-12-12T02:52:20.000Z"
-        },
-        {
-          "id": "468b1eb0ee4e",
-          "title": "酷哇科技称机器人需养成物理直觉",
-          "summary": "酷哇科技在MEET2027上表示，通用大模型之外机器人还需“养成”物理直觉，以及时应对变化。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516713.html",
-          "publishedAt": "2026-12-12T04:21:43.000Z"
-        },
-        {
-          "id": "d4f1d55304ff",
-          "title": "京东Personal Agent打通生态闭环",
-          "summary": "量子位介绍京东Personal Agent已进化到能替用户尽孝，并打通了自家生态闭环。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516677.html",
-          "publishedAt": "2026-12-12T02:40:24.000Z"
         }
       ]
     }
