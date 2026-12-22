@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-21T06:08:41.831Z",
+  "updatedAt": "2026-12-22T06:58:44.883Z",
   "days": [
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "id": "6838d88b4047",
+          "title": "Anthropic发布新版Sonnet与Opus，增强3D能力",
+          "summary": "Anthropic推出新版Sonnet和Opus模型，报道称其3D能力有所增强，两款模型定价保持不变。",
+          "category": "模型",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "publishedAt": "2026-12-21T19:30:00.000Z"
+        },
+        {
+          "id": "446ffdd3202a",
+          "title": "GPT-Ada助物理学家推进数十年难题",
+          "summary": "OpenAI称，两篇预印本论文描述物理学家借助GPT-Ada模拟加速膨胀的宇宙，并更接近实时模拟标准模型。",
+          "category": "研究",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "publishedAt": "2026-12-21T06:00:00.000Z"
+        },
+        {
+          "id": "81af4077ca01",
+          "title": "OpenAI为未发布模型GPT-Ada招募合作方",
+          "summary": "OpenAI正在征集合作伙伴，对一款尚未发布的强大模型GPT-Ada进行测试。",
+          "category": "模型",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "publishedAt": "2026-12-21T18:05:35.000Z"
+        },
+        {
+          "id": "7bcfd617ed67",
+          "title": "OpenAI推出GPT-6.2 Cyber安全模型",
+          "summary": "OpenAI发布面向漏洞研究和二进制逆向工程的新网络安全模型GPT-6.2 Cyber，可通过Daybreak Red提前使用。",
+          "category": "模型",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "publishedAt": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "id": "66b63f25964e",
+          "title": "OpenAI放宽安全从业者使用模型限制",
+          "summary": "面对企业投诉，OpenAI发布新的网络安全模型，旨在帮助防御方更快修补系统。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "publishedAt": "2026-12-21T21:35:40.000Z"
+        },
+        {
+          "id": "d6a857fefe9d",
+          "title": "微软CEO批评AI实验室制造并利用安全危机",
+          "summary": "纳德拉在个人博客撰文批评AI实验室，称其不仅制造网络安全危机，还从中获利。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "publishedAt": "2026-12-21T21:55:48.000Z"
+        },
+        {
+          "id": "9ac25fc99c04",
+          "title": "生物学家为何预感AI清算将至",
+          "summary": "报道称，Anthropic让Claude分析基因组数据，生成250多条未经证实的科学猜想，引发生物学界对AI的担忧。",
+          "category": "研究",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "publishedAt": "2026-12-21T19:26:41.000Z"
+        },
+        {
+          "id": "d750636f42c2",
+          "title": "又一名AI员工因前沿发展担忧离开谷歌",
+          "summary": "谷歌DeepMind可解释性研究员Neel Nanda辞职，担忧AI发展过快，呼吁政府干预放缓前沿AI开发。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "publishedAt": "2026-12-21T18:13:37.000Z"
+        },
+        {
+          "id": "8beb6d76e9cf",
+          "title": "谷歌称AI搜索流量下降博文属编辑失误",
+          "summary": "谷歌表示，已删除的Google Cloud博文表述过于宽泛，未反映搜索团队的官方指引。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "publishedAt": "2026-12-21T20:14:47.000Z"
+        },
+        {
+          "id": "8523379bf222",
+          "title": "Earendil发布开源智能体操作系统Pi Roam",
+          "summary": "报道称，Pi的开发商Earendil完成2500万美元种子轮融资，并推出开源智能体操作系统Pi Roam。",
+          "category": "工具",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "publishedAt": "2026-12-21T17:00:00.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "items": [
@@ -568,101 +663,6 @@
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
           "publishedAt": "2026-12-15T15:11:14.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "items": [
-        {
-          "id": "2db018a17c1d",
-          "title": "GPT-6.3 Astra发布：原生音视频与持续思考",
-          "summary": "报道称GPT-6.3 Astra打通原生音视频，支持24小时持续思考，并称成本低于Fable 5.2；奥特曼表示OpenAI彻底回来了。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516739.html",
-          "publishedAt": "2026-12-13T03:52:06.000Z"
-        },
-        {
-          "id": "233c1b38e905",
-          "title": "OpenAI称模型证明π与e代数独立",
-          "summary": "报道称OpenAI内部模型用21页证明π与e代数独立，称这一悬置百年的问题得到解决。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516837.html",
-          "publishedAt": "2026-12-13T06:30:06.000Z"
-        },
-        {
-          "id": "24a237b6b24f",
-          "title": "OpenAI称用新方法证明黎曼猜想",
-          "summary": "报道称OpenAI以145页论文和全新方法证明黎曼猜想，并称数学家已验证。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516751.html",
-          "publishedAt": "2026-12-13T03:54:26.000Z"
-        },
-        {
-          "id": "147ee710fd93",
-          "title": "Claude用户最想要的是AI安全",
-          "summary": "Anthropic调查了490,074名Claude及Claude Code用户，了解AI对其生活的影响及对公司的期待，用户最大诉求是AI安全。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-          "publishedAt": "2026-12-13T19:33:17.000Z"
-        },
-        {
-          "id": "2cc31cfc7885",
-          "title": "研究发现俄罗斯方块类游戏可阻碍AI网络攻击",
-          "summary": "研究人员发现一种不寻常的工具，或有助于应对日益增长的AI驱动网络攻击威胁。",
-          "category": "研究",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-          "publishedAt": "2026-12-13T15:00:00.000Z"
-        },
-        {
-          "id": "62fb78ed5560",
-          "title": "量子位智库发布2026年度AI十大趋势",
-          "summary": "量子位智库发布2026年度AI十大趋势，提出如何组织智能成为关键命题。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516918.html",
-          "publishedAt": "2026-12-13T14:40:54.000Z"
-        },
-        {
-          "id": "95814cb4e4df",
-          "title": "商汤称异构混推方案性价比可达海外3倍",
-          "summary": "商汤大装置宣善明称，采用异构混推方案，性价比最高可达海外主流算力方案的3倍，算力供给底层逻辑正在变化。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516849.html",
-          "publishedAt": "2026-12-13T06:52:53.000Z"
-        },
-        {
-          "id": "865e280c07e3",
-          "title": "相干科技谈经典算力物理墙与量子计算",
-          "summary": "相干科技金贻荣称经典算力撞上物理墙，算力破局需回到物理底层，并称量子计算将按双指数规律增长。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516805.html",
-          "publishedAt": "2026-12-13T14:35:32.000Z"
-        },
-        {
-          "id": "833f860e6b5b",
-          "title": "药企付费采访医生AI克隆体做市场调研",
-          "summary": "报道称初创公司让药企付费采访医生的AI克隆体而非本人，以更便宜、更快地了解医生处方行为。",
-          "category": "产品",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-          "publishedAt": "2026-12-14T10:00:00.000Z"
-        },
-        {
-          "id": "a0ae0c828385",
-          "title": "昆仑万维称中国短剧成全球第四大视听形态",
-          "summary": "昆仑万维方汉称中国短剧正在成为全球第四大视听形态，并表示AI时代的奈飞正在冉冉升起。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516815.html",
-          "publishedAt": "2026-12-13T04:00:17.000Z"
         }
       ]
     }
