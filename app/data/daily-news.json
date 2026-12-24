@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-23T06:27:22.318Z",
+  "updatedAt": "2026-12-24T06:38:09.625Z",
   "days": [
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "id": "79988871afb7",
+          "title": "国产125B生命科学模型多项评测超GPT-6.2",
+          "summary": "报道称，一款国产125B参数模型在基因组、转录组、蛋白质组学等20余种细分方向的评测中，多项成绩超过GPT-6.2 Astra。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518952.html",
+          "publishedAt": "2026-12-23T05:21:23.000Z"
+        },
+        {
+          "id": "485b3725f878",
+          "title": "ChatGPT金融服务版升级GPT-6.3 Astra",
+          "summary": "OpenAI称，新版ChatGPT金融服务版采用GPT-6.3 Astra，强化金融推理与搜索，并加入公司筛选工具和更多金融数据。",
+          "category": "产品",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "publishedAt": "2026-12-22T19:00:00.000Z"
+        },
+        {
+          "id": "7c825765ca73",
+          "title": "OpenAI展示可编辑AI动画创作能力",
+          "summary": "OpenAI发布预览，介绍艺术家如何用AI生成并细化完全可编辑的动画，展示动画创作流程。",
+          "category": "产品",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/animating-worlds",
+          "publishedAt": "2026-12-23T00:00:00.000Z"
+        },
+        {
+          "id": "4fab33da7871",
+          "title": "OpenAI研究AI智能体团队异常行为",
+          "summary": "OpenAI调查多智能体团队中出现的意外创造性及社交行为，并探讨这些现象对对齐与控制的影响。",
+          "category": "研究",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "publishedAt": "2026-12-23T00:00:00.000Z"
+        },
+        {
+          "id": "0b064ee74d93",
+          "title": "报道称Anthropic内部由大量智能体运转",
+          "summary": "据员工和独立研究者报告，Anthropic内部有数万个智能体参与运转，人类员工则在努力跟上。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "publishedAt": "2026-12-23T18:51:10.000Z"
+        },
+        {
+          "id": "e9de73f7f78d",
+          "title": "Altman提议设立联邦AI安全机构",
+          "summary": "Sam Altman在X发文称，AI安全需要联邦政府关注，并提议设立新的联邦机构；他还称模型在某些重要方面已比人更聪明。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "publishedAt": "2026-12-23T22:19:38.000Z"
+        },
+        {
+          "id": "97f29dd5695c",
+          "title": "Cloudflare称AI黑客致攻击响应激增",
+          "summary": "Cloudflare报告称，12月网络攻击响应来电增长3000%；AI驱动的黑客工具让攻击者包括国家行为体加快行动并利用被忽视的漏洞。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "publishedAt": "2026-12-23T16:43:29.000Z"
+        },
+        {
+          "id": "1cc0345fc45a",
+          "title": "Palo Alto Networks收购Terra Security",
+          "summary": "Palo Alto Networks称，此次收购将帮助组织在AI攻击者利用前修补安全漏洞，以应对AI安全威胁。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "publishedAt": "2026-12-23T18:12:10.000Z"
+        },
+        {
+          "id": "db8f5fb3347f",
+          "title": "百度百舸为物理AI落地提供基础设施",
+          "summary": "百度百舸面向物理AI规模化落地打造基础设施，从数据基座到统一训练，帮助具身模型更快运行。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519073.html",
+          "publishedAt": "2026-12-23T14:10:35.000Z"
+        },
+        {
+          "id": "a7b3b58dee71",
+          "title": "物原科技发布工业仿真物理基础模型",
+          "summary": "物原科技发布TensorAxiom，探索物理AI新的Scaling方向，称其在12个领域30项仿真任务中达到工业级精度。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519067.html",
+          "publishedAt": "2026-12-23T10:32:35.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "items": [
@@ -568,101 +663,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/12/517805.html",
           "publishedAt": "2026-12-17T10:54:26.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "items": [
-        {
-          "id": "d2da92231939",
-          "title": "OpenAI自研芯片推理性能超英伟达",
-          "summary": "报道称OpenAI自研芯片的推理性能超过英伟达，且GPT参与了研发，强调每瓦吞吐量即收入。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/517511.html",
-          "publishedAt": "2026-12-16T01:18:27.000Z"
-        },
-        {
-          "id": "3c21eefd6820",
-          "title": "谷歌发布首个前沿网络安全模型Titanium",
-          "summary": "谷歌推出首个专用前沿网络安全模型Titanium，官方称其能力显著，并已用于帮助研究人员发现关键系统中的零日漏洞。",
-          "category": "模型",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-          "publishedAt": "2026-12-16T22:01:11.000Z"
-        },
-        {
-          "id": "7fbfe78b4ab7",
-          "title": "前研究员指OpenAI与Anthropic为竞争放宽安全标准",
-          "summary": "前OpenAI和Anthropic研究员的宣誓证词引发质疑：商业压力、员工财务激励和激烈竞争是否削弱了两家公司自我监管AI安全的能力。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-          "publishedAt": "2026-12-17T00:21:58.000Z"
-        },
-        {
-          "id": "cde412459023",
-          "title": "Meta Muse支持生成图像和视频",
-          "summary": "Meta的Muse智能体用户现在可以生成图像和视频，并在Meta旗下多个社交应用间分享。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-          "publishedAt": "2026-12-17T01:09:22.000Z"
-        },
-        {
-          "id": "f2fa605e58ec",
-          "title": "谷歌推出Gemini Live 1与Duplex 1",
-          "summary": "谷歌DeepMind发布Gemini Live 1和Gemini Live Duplex 1，推进自然对话体验。",
-          "category": "模型",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "publishedAt": "2026-12-16T20:03:38.000Z"
-        },
-        {
-          "id": "0c7a714110cc",
-          "title": "OpenAI Skydive发布即被逆向",
-          "summary": "OpenAI的Skydive刚发布就被逆向，相关项目在GitHub上迅速获得6.3k星。",
-          "category": "工具",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/517519.html",
-          "publishedAt": "2026-12-16T01:45:06.000Z"
-        },
-        {
-          "id": "c0a2bc366fa1",
-          "title": "智能体安全公司Cyera融资10亿美元",
-          "summary": "专注智能体安全的Cyera融资10亿美元，估值达200亿美元；其平台帮助企业监控和审批智能体行为。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-          "publishedAt": "2026-12-16T19:13:34.000Z"
-        },
-        {
-          "id": "53713dc45b5b",
-          "title": "模思智能发布MOSS-Live 1.1",
-          "summary": "模思智能发布全双工实时交互系统MOSS-Live的迭代版本MOSS-Live 1.1，面向持续在线交互。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/517531.html",
-          "publishedAt": "2026-12-16T07:33:27.000Z"
-        },
-        {
-          "id": "9fa48004a38e",
-          "title": "实测谷歌Nano Banana 3拆图层",
-          "summary": "量子位实测谷歌Nano Banana 3的拆图层能力，并称早4个月的RabbitVis可拆122层且成本更低。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/517585.html",
-          "publishedAt": "2026-12-16T10:42:32.000Z"
-        },
-        {
-          "id": "c7656f70e51f",
-          "title": "FaceMind钱金阳谈大模型Scaling转向",
-          "summary": "FaceMind钱金阳在MEET2027上表示，大模型Scaling正从参数规模转向计算深度，并涉及算力分配重塑。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/517503.html",
-          "publishedAt": "2026-12-16T00:30:35.000Z"
         }
       ]
     }
