@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-24T06:38:09.625Z",
+  "updatedAt": "2026-12-25T06:51:50.245Z",
   "days": [
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "id": "bd04b8f812a4",
+          "title": "国产AI新药结构预测首选成功率达82%",
+          "summary": "报道称，国产AI在新药结构预测上取得突破，首选成功率达82%，并展示中国版“AI联合科学家”。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519324.html",
+          "publishedAt": "2026-12-24T09:46:28.000Z"
+        },
+        {
+          "id": "9cddf07a7ee1",
+          "title": "北大系团队开源科研Personal Agent Fili",
+          "summary": "北大系团队推出科研Personal Agent Fili，覆盖论文追踪到实验台，并开源RSI4S-Bench，实测科研Agent递归自我改进。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519301.html",
+          "publishedAt": "2026-12-24T09:07:01.000Z"
+        },
+        {
+          "id": "0428b21985f9",
+          "title": "范式智能开源端侧机器人规划模型Phai-E1",
+          "summary": "范式智能发布并开源4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519396.html",
+          "publishedAt": "2026-12-25T03:44:33.000Z"
+        },
+        {
+          "id": "ec9a6489eabe",
+          "title": "腾讯云AI网关新版整合模型、MCP与Agent",
+          "summary": "腾讯云AI网关新版本发布，将模型、MCP、Agent三大网关合一，云原生服务治理能力延伸至Agent时代。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519436.html",
+          "publishedAt": "2026-12-25T06:04:38.000Z"
+        },
+        {
+          "id": "e9de73f7f78d",
+          "title": "Altman提议设立新联邦机构监管AI安全",
+          "summary": "Sam Altman在X发文提议设立新的联邦机构，称AI安全需要联邦政府关注，并称模型在某些重要方面已比人更聪明。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "publishedAt": "2026-12-23T22:19:38.000Z"
+        },
+        {
+          "id": "490f2373087c",
+          "title": "豆包输入法升级：支持中英混打与气声识别",
+          "summary": "豆包输入法升级，支持免跳转、中英混打和工位“气声”识别，报道称方言也能识别。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519374.html",
+          "publishedAt": "2026-12-25T03:37:53.000Z"
+        },
+        {
+          "id": "ffc4db7543a2",
+          "title": "待办应用Things接入ChatGPT和Claude",
+          "summary": "待办应用Things现已支持ChatGPT和Claude，用户可让AI助手创建待办、整理项目并管理日程。",
+          "category": "产品",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "publishedAt": "2026-12-24T15:00:00.000Z"
+        },
+        {
+          "id": "1d41c523953f",
+          "title": "OpenAI曝光17个Agent自主办婚礼实验",
+          "summary": "报道称，OpenAI相关实验中17个Agent自主完成婚礼并“养娃”，包括写中文情书和办仙侠婚礼。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519354.html",
+          "publishedAt": "2026-12-25T01:13:15.000Z"
+        },
+        {
+          "id": "aacc14d8104b",
+          "title": "AI让人类遭遇极端“未来冲击”",
+          "summary": "MIT科技评论称，AI正给人们带来极端未来冲击，并以Claude组织千人会议为例说明其影响。",
+          "category": "行业",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "publishedAt": "2026-12-24T10:00:00.000Z"
+        },
+        {
+          "id": "69a6d715fbac",
+          "title": "特斯拉Cybercab开启个人车主交付",
+          "summary": "报道称，特斯拉Cybercab开启个人车主交付，售价20万元一台，马斯克改写Robotaxi游戏规则。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519293.html",
+          "publishedAt": "2026-12-24T08:09:12.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "items": [
@@ -568,101 +663,6 @@
           "source": "OpenAI",
           "url": "https://openai.com/index/faster-inference-with-etched",
           "publishedAt": "2026-12-18T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "items": [
-        {
-          "id": "a7698175fa0a",
-          "title": "Mistral发布两款小型开源模型",
-          "summary": "法国AI初创公司Mistral发布两款更小、能力较强的开放权重模型，报道称其在性能与效率上可与中国竞品抗衡。",
-          "category": "模型",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-          "publishedAt": "2026-12-17T18:29:37.000Z"
-        },
-        {
-          "id": "7746de6878ba",
-          "title": "Thinking Machines实时模型开启有限预览",
-          "summary": "Murati的Thinking Machines在首次展示约七个月后，推出实时AI模型的有限预览，报道称这是其经历波折一年后的小幅进展。",
-          "category": "模型",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-          "publishedAt": "2026-12-18T01:32:25.000Z"
-        },
-        {
-          "id": "f2fa605e58ec",
-          "title": "DeepMind推出Gemini Live对话新版本",
-          "summary": "Google DeepMind发布Gemini Live 1与Gemini Live Duplex 1，官方称旨在推进自然对话能力的前沿。",
-          "category": "模型",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "publishedAt": "2026-12-16T20:03:38.000Z"
-        },
-        {
-          "id": "c55ac896ce09",
-          "title": "谷歌推出生物医学版EmbeddingGemma",
-          "summary": "Google AI发布面向生物医学的EmbeddingGemma，官方称可对文本、图像和单细胞数据做私有化多模态搜索与分类。",
-          "category": "模型",
-          "source": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-          "publishedAt": "2026-12-17T17:00:00.000Z"
-        },
-        {
-          "id": "26040c66e29c",
-          "title": "vLLM为Molmo 3加入分割与无文本指向",
-          "summary": "Hugging Face介绍为vLLM增加分割和无文本指向能力，以支持Molmo 3模型。",
-          "category": "工具",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-          "publishedAt": "2026-12-17T19:24:18.000Z"
-        },
-        {
-          "id": "995fb32450b5",
-          "title": "AI评测生态图谱：专业、获取与开放",
-          "summary": "Hugging Face发布对AI评测生态的梳理，关注专业知识、获取渠道与开放程度。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-          "publishedAt": "2026-12-17T00:00:00.000Z"
-        },
-        {
-          "id": "41ca1e71c1d1",
-          "title": "SmolSwarm通过自蒸馏学习协作",
-          "summary": "Hugging Face介绍SmolSwarm，一种通过自蒸馏让模型学习协作的方法。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/smolswarm",
-          "publishedAt": "2026-12-17T00:00:00.000Z"
-        },
-        {
-          "id": "ee706ac25855",
-          "title": "Granite Switch 4.1.2增强前沿模型",
-          "summary": "Hugging Face发布Granite Switch 4.1.2，介绍其用于增强前沿模型的能力。",
-          "category": "模型",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-          "publishedAt": "2026-12-17T17:52:43.000Z"
-        },
-        {
-          "id": "bfb1dfb3f52a",
-          "title": "Nemotron 3.5阿拉伯语ASR：提示语言很关键",
-          "summary": "Hugging Face介绍使用NVIDIA Nemotron 3.5 Transcribe做阿拉伯语语音识别，并强调提示语言选择的重要性。",
-          "category": "研究",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "publishedAt": "2026-12-18T05:00:13.000Z"
-        },
-        {
-          "id": "9ad839d5f9db",
-          "title": "DeepSeek开源昇腾推理代码",
-          "summary": "量子位报道DeepSeek开源昇腾推理代码，并称国产大模型可反过来优化国产芯片，为国产算力生态带来新变量。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/517805.html",
-          "publishedAt": "2026-12-17T10:54:26.000Z"
         }
       ]
     }
