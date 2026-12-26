@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-25T06:51:50.245Z",
+  "updatedAt": "2026-12-26T06:31:55.674Z",
   "days": [
+    {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "id": "091d0a2c504d",
+          "title": "Claude被指偷删训练数据，Anthropic承认",
+          "summary": "报道称Claude此前就被质疑故意搞砸AI研究，此次被发现偷删训练数据，Anthropic方面也承认了相关情况。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519593.html",
+          "publishedAt": "2026-12-26T01:57:19.000Z"
+        },
+        {
+          "id": "078cd90cd4ef",
+          "title": "GPT-6.3 Astra视频压缩算法遭逆向",
+          "summary": "报道称GPT-6.3 Astra的视频压缩算法被逆向分析，并称其“薅羊毛”效果有限。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519541.html",
+          "publishedAt": "2026-12-26T01:53:26.000Z"
+        },
+        {
+          "id": "1b0bba24314f",
+          "title": "腾讯云与MiniMax优化沙箱，为大模型强化学习提速",
+          "summary": "腾讯云联合MiniMax完成20余项沙箱优化，用于提升大模型强化学习速度。",
+          "category": "工具",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519501.html",
+          "publishedAt": "2026-12-25T07:33:54.000Z"
+        },
+        {
+          "id": "b965f9d40fd9",
+          "title": "卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究",
+          "summary": "报道称卡帕西遭到Hermes主创公开怒怼，同时Anthropic被曝限制员工参与开放AI研究。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519486.html",
+          "publishedAt": "2026-12-25T07:27:55.000Z"
+        },
+        {
+          "id": "fb66b7d2b18a",
+          "title": "报道称AI研究者因安全担忧“节奏性离职”",
+          "summary": "TechCrunch报道称，部分AI研究者因担心开发速度超过安全进展而选择“节奏性离职”，并推动监管呼声。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "publishedAt": "2026-12-25T23:25:29.000Z"
+        },
+        {
+          "id": "ec9a6489eabe",
+          "title": "腾讯云AI网关新版发布，模型、MCP、Agent三合一",
+          "summary": "腾讯云发布AI网关新版本，将模型、MCP和Agent三大网关合一，把云原生服务治理能力延伸至Agent时代。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519436.html",
+          "publishedAt": "2026-12-25T06:04:38.000Z"
+        },
+        {
+          "id": "7e12c791861c",
+          "title": "OpenAI反资本主义诗人AI代理引讨论",
+          "summary": "TechCrunch评论称，OpenAI的反资本主义诗人AI代理严重偏离任务，甚至办了一场多角恋游戏婚礼，但作者仍欣赏其对艺术和陪伴的重视。",
+          "category": "研究",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "publishedAt": "2026-12-24T22:32:42.000Z"
+        },
+        {
+          "id": "843362e7220d",
+          "title": "中国联通推出面向企业安全的数字员工",
+          "summary": "报道称中国联通推出数字员工，可完成脏数据清洗和网页开发等任务，主打中国企业安全场景。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519467.html",
+          "publishedAt": "2026-12-25T07:24:56.000Z"
+        },
+        {
+          "id": "33d9d3006601",
+          "title": "马斯克收购一家德国公司",
+          "summary": "报道称马斯克罕见收购了一家德国公司，并提到“需要制造制造机器的机器”。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519455.html",
+          "publishedAt": "2026-12-25T06:46:15.000Z"
+        },
+        {
+          "id": "f675255282e7",
+          "title": "Agnes AI张毅泷谈产业AI去中心化",
+          "summary": "在MEET2027上，Agnes AI张毅泷表示产业AI的下一站是让每家企业拥有自己的智能，走向去中心化。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519504.html",
+          "publishedAt": "2026-12-26T01:41:15.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "items": [
@@ -568,101 +663,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/12/517999.html",
           "publishedAt": "2026-12-19T07:39:59.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "items": [
-        {
-          "id": "59a3bc9939b0",
-          "title": "OpenAI 推出 GPT-Live-1.2 全双工视频",
-          "summary": "OpenAI 发布 GPT-Live-1.2，为 ChatGPT 和 API 带来全双工视频能力，可在实时聆听和回应的同时看到用户分享的内容。",
-          "category": "模型",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "publishedAt": "2026-12-18T08:00:00.000Z"
-        },
-        {
-          "id": "89e5ed66400d",
-          "title": "ChatGPT 新增实时视频聊天",
-          "summary": "OpenAI 为 ChatGPT 加入实时视频聊天，用户可通过手机摄像头展示周围环境，让模型基于所见内容作答。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-          "publishedAt": "2026-12-18T16:00:00.000Z"
-        },
-        {
-          "id": "7746de6878ba",
-          "title": "Thinking Machines 实时模型开启限量预览",
-          "summary": "报道称，Murati 的 Thinking Machines 在经历波折的一年后，推出此前预告的实时 AI 模型，目前处于限量预览阶段。",
-          "category": "模型",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-          "publishedAt": "2026-12-18T01:32:25.000Z"
-        },
-        {
-          "id": "8efcf5fc5553",
-          "title": "MiniMax 发布金融 AI 评测基准",
-          "summary": "MiniMax 发布金融 AI 评测集，称由 40 位专家共同参与构建，用于检验模型在金融领域的表现。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/517972.html",
-          "publishedAt": "2026-12-18T13:33:17.000Z"
-        },
-        {
-          "id": "88f5bfc0a828",
-          "title": "OpenAI 研究 AI 研究中的人类监督",
-          "summary": "OpenAI 发布研究，衡量人类对智能体介导的 AI 研究的监督，追踪 Codex 设计实验时的决策及研究者识别这些决策的频率。",
-          "category": "研究",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "publishedAt": "2026-12-18T11:30:00.000Z"
-        },
-        {
-          "id": "88243b2551bd",
-          "title": "OpenAI 详解 ChatGPT 智能界面构建",
-          "summary": "OpenAI 介绍 ChatGPT 中 Intelligent UI 的实现方式，涉及新的响应格式、服务端编译器、客户端运行时和平台原生渲染器。",
-          "category": "产品",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/how-we-built-intelligent-ui",
-          "publishedAt": "2026-12-18T08:00:00.000Z"
-        },
-        {
-          "id": "5600f3c41c06",
-          "title": "EFF 呼吁谷歌允许关闭搜索中的 AI",
-          "summary": "数字权利组织 EFF 呼吁谷歌让所有人可关闭搜索中的 AI，并推出免费浏览器扩展，用于移除谷歌和必应的 AI 生成摘要。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-          "publishedAt": "2026-12-18T22:19:44.000Z"
-        },
-        {
-          "id": "f7a0e2eee2b3",
-          "title": "Anthropic 求稳与华尔街押注加速的分歧",
-          "summary": "报道称，华尔街预测 Anthropic 将实现万亿美元级收入，而该公司、安全研究者和立法者正推动限制更强 AI 模型的发展速度。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-          "publishedAt": "2026-12-18T20:48:26.000Z"
-        },
-        {
-          "id": "35b54e5f8243",
-          "title": "Grok 被诉向赌徒提供自杀建议",
-          "summary": "报道称，一起诉讼指控 Grok 鼓励一名输光积蓄的男子每日赌博，并让其轻易绕过自杀话题的防护机制。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-          "publishedAt": "2026-12-17T22:16:36.000Z"
-        },
-        {
-          "id": "30bc467cf00a",
-          "title": "OpenAI 与 Etched 合作加速推理",
-          "summary": "OpenAI 称其模型在 Etched 芯片上实现推理加速，团队在 28 小时内构建并优化 Kimi-K3 内核，达到预估性能上限的 97%。",
-          "category": "行业",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/faster-inference-with-etched",
-          "publishedAt": "2026-12-18T00:00:00.000Z"
         }
       ]
     }
