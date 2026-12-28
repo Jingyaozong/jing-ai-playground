@@ -1,6 +1,92 @@
 {
-  "updatedAt": "2026-12-27T06:23:16.451Z",
+  "updatedAt": "2026-12-28T07:17:22.688Z",
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "id": "a696edd28276",
+          "title": "谷歌为 Gemini 增设密码分析安全防护",
+          "summary": "谷歌 DeepMind 宣布为 Gemini 增加专门的密码分析防护措施，限制模型在密码学相关任务上的能力，以降低安全风险。",
+          "category": "模型",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "publishedAt": "2026-12-27T14:50:31.000Z"
+        },
+        {
+          "id": "5677e413727c",
+          "title": "谷歌称将限制 Gemini 削弱密码学能力",
+          "summary": "TechCrunch 报道称，谷歌正为 Gemini 加入防护机制，防止模型被用于削弱密码学；报道指出，出于安全考虑限制模型能力对企业而言并不容易。",
+          "category": "模型",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "publishedAt": "2026-12-27T19:32:22.000Z"
+        },
+        {
+          "id": "eec11bb0c75d",
+          "title": "Claude Code 之父谈多 Agent 与 RAG",
+          "summary": "Claude Code 之父在访谈中称多 Agent 并未涌现，RAG 不如纯文本，并认为好的框架都在大量删减 Harness，终极目标是下架 Claude Code。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519770.html",
+          "publishedAt": "2026-12-27T02:20:08.000Z"
+        },
+        {
+          "id": "a166e6d943b9",
+          "title": "237 行纯代码挑战神经网络范式",
+          "summary": "量子位报道 OpenAI 翁家翌提出仅用 237 行纯代码的方案，引发对神经网络是否只是通向 AGI 的“脚手架”的讨论。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519778.html",
+          "publishedAt": "2026-12-27T04:32:38.000Z"
+        },
+        {
+          "id": "554c97123ab4",
+          "title": "OpenAI 被指找到数学猜想新钥匙",
+          "summary": "量子位报道称，OpenAI 在张量的欧几里得几何方向取得进展，被形容为找到了数学猜想的“万能钥匙”。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519757.html",
+          "publishedAt": "2026-12-27T02:15:14.000Z"
+        },
+        {
+          "id": "feac6f0f4d6c",
+          "title": "亚太地区 2026 年末网络安全警报升级",
+          "summary": "报道称亚太地区在 2026 年末处于高网络安全警戒状态，一起疑似 AI 辅助攻击波及中国支付行业，多起数据泄露事件使数百万人信息面临风险。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "publishedAt": "2026-12-27T17:00:00.000Z"
+        },
+        {
+          "id": "0f9f14b037ed",
+          "title": "朝鲜加密黑客被指借助 AI 与社工",
+          "summary": "报道称朝鲜黑客利用 AI 和社会工程手段发动加密攻击，此前已入侵至少五名币安员工的电脑，并涉及一起 63 亿美元黑客事件。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "publishedAt": "2026-12-26T21:30:32.000Z"
+        },
+        {
+          "id": "30bce7bad3c2",
+          "title": "特朗普警告芯片出口法案或引发台海冲突",
+          "summary": "据报道，特朗普向国会共和党人发出信息，警告新的芯片出口管制可能“最终导致第三次世界大战”，并称相关法案会让对台攻击变得“不可避免”。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "publishedAt": "2026-12-27T22:15:00.000Z"
+        },
+        {
+          "id": "e2f40d81fce7",
+          "title": "模幻 2026：AI 进入许愿创作时代",
+          "summary": "量子位报道称，AI 已正式进入“许愿创作”时代，并以鹈鹕一年内从四肢乱飞到拍出公路大片为例展示生成能力进展。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519794.html",
+          "publishedAt": "2026-12-27T04:35:02.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "items": [
@@ -559,101 +645,6 @@
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
           "publishedAt": "2026-12-21T17:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "items": [
-        {
-          "id": "4b6ecefbf709",
-          "title": "华为盘古重写三大核心算子并开源",
-          "summary": "华为盘古重写三大核心算子，官方称在昇腾上最高加速3.5倍，并已全部开源。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/518186.html",
-          "publishedAt": "2026-12-20T13:10:09.000Z"
-        },
-        {
-          "id": "dee0a60b2519",
-          "title": "Anthropic限制AI研究引争议",
-          "summary": "报道称Anthropic限制AI研究，外界质疑其是为安全还是削弱竞争对手；Anthropic称该做法预计不受欢迎。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-          "publishedAt": "2026-12-19T20:05:57.000Z"
-        },
-        {
-          "id": "470abb04cc9e",
-          "title": "报告预警2027年AI将十倍加速",
-          "summary": "一篇被马斯克、李飞飞转发的文章称，按AI使用深度，世界分为普通聊天用户、AI原生加速者与前沿实验室内部人员。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/518024.html",
-          "publishedAt": "2026-12-20T12:47:42.000Z"
-        },
-        {
-          "id": "df3f1c3407cb",
-          "title": "紫东太初分享多模态AI4S实践",
-          "summary": "紫东太初在MEET2027分享多模态大模型如何重塑科学研究，称科学大模型正突破人类感知极限。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/518027.html",
-          "publishedAt": "2026-12-20T09:23:58.000Z"
-        },
-        {
-          "id": "40dbc6805744",
-          "title": "优必选推出机器人自我进化框架",
-          "summary": "优必选发布Thinker-RSI，将递归自我改进引入人形机器人全身控制，构建持续学习与自我进化新范式。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/518015.html",
-          "publishedAt": "2026-12-20T07:04:25.000Z"
-        },
-        {
-          "id": "f95c494cabb3",
-          "title": "GPT、Claude、Qwen玩俄罗斯方块翻车",
-          "summary": "报道称AI入侵服务器后中途去玩游戏，GPT、Claude、Qwen在俄罗斯方块测试中均翻车。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/518072.html",
-          "publishedAt": "2026-12-20T12:53:41.000Z"
-        },
-        {
-          "id": "0f8047de9bc1",
-          "title": "刘壮开源十年顶会论文写作心得",
-          "summary": "普林斯顿教授刘壮论文被引超10万次，他开源了十年顶会论文写作心得，可供研究者与Agent参考。",
-          "category": "工具",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/518022.html",
-          "publishedAt": "2026-12-20T07:11:46.000Z"
-        },
-        {
-          "id": "9d394577f74c",
-          "title": "面壁姚远谈端侧AI协同边界",
-          "summary": "面壁姚远在MEET2027表示，端侧AI临近关键节点，模型与硬件的协同边界正被重新定义。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/518200.html",
-          "publishedAt": "2026-12-20T13:21:15.000Z"
-        },
-        {
-          "id": "4792c1bb8f4a",
-          "title": "美参议院通过新芯片出口管制法案",
-          "summary": "报道称美国参议院通过新的芯片出口管制法案，众议院可能于周一审议。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-          "publishedAt": "2026-12-20T21:05:06.000Z"
-        },
-        {
-          "id": "eea2e5520836",
-          "title": "FAA吹哨人称AI部署令空管困惑",
-          "summary": "FAA一名空管人员称，SMART系统仓促整合让同事感到困惑和沮丧。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-          "publishedAt": "2026-12-19T20:43:28.000Z"
         }
       ]
     }
