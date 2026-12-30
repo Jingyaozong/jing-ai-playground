@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-28T07:17:22.688Z",
+  "updatedAt": "2026-12-30T07:05:03.201Z",
   "days": [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "id": "830fc4ec96a2",
+          "title": "Sand.ai开源MAGI-2视频模型",
+          "summary": "量子位报道，Sand.ai开源MAGI-2视频模型，放出全套代码与权重，并称国产算力快速适配。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520025.html",
+          "publishedAt": "2026-12-29T06:47:36.000Z"
+        },
+        {
+          "id": "65ce6e3f5eec",
+          "title": "OpenAI新功能支持iPhone开发App",
+          "summary": "量子位报道，OpenAI推出新功能，用户可直接用iPhone开发App，无需Mac，进一步降低编程门槛。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520014.html",
+          "publishedAt": "2026-12-29T04:56:02.000Z"
+        },
+        {
+          "id": "018aafb49a16",
+          "title": "Perplexity用猜词游戏评测前沿模型",
+          "summary": "TechCrunch报道，Perplexity提出用猜词游戏准确衡量前沿AI模型能力，但实际操作并不简单。",
+          "category": "研究",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "publishedAt": "2026-12-28T21:27:00.000Z"
+        },
+        {
+          "id": "6786eb116754",
+          "title": "Meta私下对AI前景看法与公开说法不同",
+          "summary": "TechCrunch报道，Meta公开讲述乐观的AI故事，但其首席AI官在私下描绘了不同图景。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "publishedAt": "2026-12-30T00:02:26.000Z"
+        },
+        {
+          "id": "9029bbdd3760",
+          "title": "预测2027年AI使用更便宜、建设更贵",
+          "summary": "TechCrunch报道，AI投资人和创始人预测2027年智能更便宜、基础设施整合，前沿实验室定价权承压。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "publishedAt": "2026-12-29T15:45:00.000Z"
+        },
+        {
+          "id": "aedbdae572fd",
+          "title": "小鹏CEO称人形机器人或比汽车更赚钱",
+          "summary": "TechCrunch报道，小鹏CEO何小鹏预计公司人形机器人业务三到四年内利润将超过汽车业务。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "publishedAt": "2026-12-29T20:15:00.000Z"
+        },
+        {
+          "id": "21022bb6a336",
+          "title": "英伟达2023年以来最大AI初创投资",
+          "summary": "TechCrunch梳理英伟达自2023年以来对100多家AI初创公司的投资，涵盖AI实验室到机器人等领域。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "publishedAt": "2026-12-29T16:05:00.000Z"
+        },
+        {
+          "id": "107c36ddee9d",
+          "title": "AI或给2027年工人带来更多安全漏洞",
+          "summary": "TechCrunch报道，AI尚未引发就业末日，但正挤压初级程序员，并可能增加网络安全防护需求。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "publishedAt": "2026-12-28T22:30:28.000Z"
+        },
+        {
+          "id": "54e26f838491",
+          "title": "OpenAI扩张下AI创始人的五条经验",
+          "summary": "TechCrunch报道，随着OpenAI和Anthropic进入新市场，一位风投和两位高管分享AI创业者的五条经验。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "publishedAt": "2026-12-28T20:33:01.000Z"
+        },
+        {
+          "id": "2d34bc19b1cf",
+          "title": "RoboScience发布Dodopod咚咚包",
+          "summary": "量子位报道，RoboScience机器科学发布Dodopod咚咚包，称三步即可教机器人新本领，并免费开放。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519999.html",
+          "publishedAt": "2026-12-29T03:17:30.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
@@ -550,101 +645,6 @@
           "source": "MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
           "publishedAt": "2026-12-21T19:26:41.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "items": [
-        {
-          "id": "6838d88b4047",
-          "title": "Anthropic发布新版Sonnet与Opus，增强3D能力",
-          "summary": "Anthropic推出新版Sonnet和Opus模型，报道称其3D能力有所增强，两款模型定价保持不变。",
-          "category": "模型",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-          "publishedAt": "2026-12-21T19:30:00.000Z"
-        },
-        {
-          "id": "446ffdd3202a",
-          "title": "GPT-Ada助物理学家推进数十年难题",
-          "summary": "OpenAI称，两篇预印本论文描述物理学家借助GPT-Ada模拟加速膨胀的宇宙，并更接近实时模拟标准模型。",
-          "category": "研究",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "publishedAt": "2026-12-21T06:00:00.000Z"
-        },
-        {
-          "id": "81af4077ca01",
-          "title": "OpenAI为未发布模型GPT-Ada招募合作方",
-          "summary": "OpenAI正在征集合作伙伴，对一款尚未发布的强大模型GPT-Ada进行测试。",
-          "category": "模型",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-          "publishedAt": "2026-12-21T18:05:35.000Z"
-        },
-        {
-          "id": "7bcfd617ed67",
-          "title": "OpenAI推出GPT-6.2 Cyber安全模型",
-          "summary": "OpenAI发布面向漏洞研究和二进制逆向工程的新网络安全模型GPT-6.2 Cyber，可通过Daybreak Red提前使用。",
-          "category": "模型",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "publishedAt": "2026-12-21T00:00:00.000Z"
-        },
-        {
-          "id": "66b63f25964e",
-          "title": "OpenAI放宽安全从业者使用模型限制",
-          "summary": "面对企业投诉，OpenAI发布新的网络安全模型，旨在帮助防御方更快修补系统。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-          "publishedAt": "2026-12-21T21:35:40.000Z"
-        },
-        {
-          "id": "d6a857fefe9d",
-          "title": "微软CEO批评AI实验室制造并利用安全危机",
-          "summary": "纳德拉在个人博客撰文批评AI实验室，称其不仅制造网络安全危机，还从中获利。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-          "publishedAt": "2026-12-21T21:55:48.000Z"
-        },
-        {
-          "id": "9ac25fc99c04",
-          "title": "生物学家为何预感AI清算将至",
-          "summary": "报道称，Anthropic让Claude分析基因组数据，生成250多条未经证实的科学猜想，引发生物学界对AI的担忧。",
-          "category": "研究",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-          "publishedAt": "2026-12-21T19:26:41.000Z"
-        },
-        {
-          "id": "d750636f42c2",
-          "title": "又一名AI员工因前沿发展担忧离开谷歌",
-          "summary": "谷歌DeepMind可解释性研究员Neel Nanda辞职，担忧AI发展过快，呼吁政府干预放缓前沿AI开发。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-          "publishedAt": "2026-12-21T18:13:37.000Z"
-        },
-        {
-          "id": "8beb6d76e9cf",
-          "title": "谷歌称AI搜索流量下降博文属编辑失误",
-          "summary": "谷歌表示，已删除的Google Cloud博文表述过于宽泛，未反映搜索团队的官方指引。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-          "publishedAt": "2026-12-21T20:14:47.000Z"
-        },
-        {
-          "id": "8523379bf222",
-          "title": "Earendil发布开源智能体操作系统Pi Roam",
-          "summary": "报道称，Pi的开发商Earendil完成2500万美元种子轮融资，并推出开源智能体操作系统Pi Roam。",
-          "category": "工具",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-          "publishedAt": "2026-12-21T17:00:00.000Z"
         }
       ]
     }
