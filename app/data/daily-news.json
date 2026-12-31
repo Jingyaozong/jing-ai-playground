@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-30T07:05:03.201Z",
+  "updatedAt": "2026-12-31T07:09:09.792Z",
   "days": [
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "id": "a07c4fc7e4c1",
+          "title": "小米发布通用机器人基座模型Xiaomi-Robotics-2",
+          "summary": "小米发布国内首个“真实场景开箱即用”的通用机器人基座模型，官方称其面向真实世界。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520099.html",
+          "publishedAt": "2026-12-30T07:52:09.000Z"
+        },
+        {
+          "id": "8e48c4945fe0",
+          "title": "高德发布具身仿真平台ABot-Sim 0",
+          "summary": "高德发布具身仿真平台ABot-Sim 0，打通仿真训练全链路，报道称真机补拣货成功率超90%。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520106.html",
+          "publishedAt": "2026-12-30T08:09:17.000Z"
+        },
+        {
+          "id": "9441f26591e7",
+          "title": "具身模型实现200+任务零样本泛化",
+          "summary": "报道称某具身模型在200多个任务上实现零样本泛化，效率较GPT-Ada提升89倍。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520277.html",
+          "publishedAt": "2026-12-31T03:41:23.000Z"
+        },
+        {
+          "id": "eab6e3da0f5c",
+          "title": "威云创达支持Sand.ai MAGI-2本地部署",
+          "summary": "威云创达宣布Day 0支持Sand.ai新一代模型MAGI-2本地部署，推动AI视频创作落地。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520260.html",
+          "publishedAt": "2026-12-31T03:16:53.000Z"
+        },
+        {
+          "id": "1ff5b1215e45",
+          "title": "B站发布AI测评趋势观察并升级榜单",
+          "summary": "B站“AI无限竞技场”发布2026 AI测评趋势观察，称00后创作者占比超五成，并同步升级模型测评榜单。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520088.html",
+          "publishedAt": "2026-12-30T06:13:28.000Z"
+        },
+        {
+          "id": "de285196809a",
+          "title": "空间相机进入硅谷供应链，缓解数据荒",
+          "summary": "报道称一款鸡蛋大小的空间相机进入硅谷供应链，具备5毫米精度和30米测距不衰减能力。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520243.html",
+          "publishedAt": "2026-12-30T13:32:06.000Z"
+        },
+        {
+          "id": "994c9e783929",
+          "title": "国产GPU发布多款新品，开发者破百万",
+          "summary": "报道称国产GPU厂商发布10余款新品，开发者数量突破100万，并展示纯国产晶圆。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520127.html",
+          "publishedAt": "2026-12-30T11:51:56.000Z"
+        },
+        {
+          "id": "aaaac809452a",
+          "title": "元点机器人5000台人形机器人量产交付",
+          "summary": "乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式，并开放量产工厂。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520116.html",
+          "publishedAt": "2026-12-30T10:13:28.000Z"
+        },
+        {
+          "id": "aedbdae572fd",
+          "title": "小鹏CEO称人形机器人或比汽车更赚钱",
+          "summary": "小鹏创始人何小鹏对TechCrunch表示，预计三到四年内人形机器人业务利润将超过汽车业务。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "publishedAt": "2026-12-29T20:15:00.000Z"
+        },
+        {
+          "id": "6786eb116754",
+          "title": "Meta首席AI官私下对AI前景看法不同",
+          "summary": "TechCrunch报道称，Meta对外讲述乐观的AI故事，但其首席AI官Alexandr Wang私下描绘了不同图景。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "publishedAt": "2026-12-30T00:02:26.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "items": [
@@ -550,101 +645,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/12/519067.html",
           "publishedAt": "2026-12-23T10:32:35.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "items": [
-        {
-          "id": "485b3725f878",
-          "title": "OpenAI推出金融服务版ChatGPT",
-          "summary": "OpenAI发布面向金融服务的ChatGPT，搭载GPT-6.3 Astra，官方称其金融推理、搜索、公司筛选与数据覆盖均有增强。",
-          "category": "产品",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "publishedAt": "2026-12-22T19:00:00.000Z"
-        },
-        {
-          "id": "bcb138e27759",
-          "title": "OpenAI说明安全案例评估方法",
-          "summary": "OpenAI介绍其安全案例机制，用于决定何时启动或暂停训练，并说明团队如何评估对齐、隔离与监控。",
-          "category": "研究",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "publishedAt": "2026-12-22T12:00:00.000Z"
-        },
-        {
-          "id": "3df0162a4f68",
-          "title": "DeepMind为AI智能体加实时安全监督",
-          "summary": "Google DeepMind发布内置安全监督智能体的早期评估，介绍对AI智能体的实时安全监管方案。",
-          "category": "研究",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "publishedAt": "2026-12-22T14:02:46.000Z"
-        },
-        {
-          "id": "66b63f25964e",
-          "title": "OpenAI放宽网络安全模型限制",
-          "summary": "面对企业反馈，OpenAI推出新的网络安全模型，报道称其旨在帮助防御方更快修补系统。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-          "publishedAt": "2026-12-21T21:35:40.000Z"
-        },
-        {
-          "id": "4f28525cabac",
-          "title": "Cognition将Devin带到iPhone和iPad",
-          "summary": "Cognition的AI编程智能体Devin登陆iPhone和iPad，开发者可移动端委派编程任务、审查合并请求并合并代码。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-          "publishedAt": "2026-12-22T16:41:50.000Z"
-        },
-        {
-          "id": "83f1cdf14155",
-          "title": "Meta设想AI智能体社交互联",
-          "summary": "Meta提出未来社交网络愿景，让用户的AI智能体与亲友的智能体建立联系并协调日程。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-          "publishedAt": "2026-12-22T15:45:15.000Z"
-        },
-        {
-          "id": "fd11a2c64158",
-          "title": "印度非营利组织请求封禁WhatsApp版Muse",
-          "summary": "Meta的Muse在印度上线数日后遭反垄断投诉，一家非营利组织要求监管机构在允许竞品AI助手前阻止其登陆WhatsApp。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-          "publishedAt": "2026-12-22T13:33:18.000Z"
-        },
-        {
-          "id": "9b477168eadd",
-          "title": "AI实验室限制密码分析引争议",
-          "summary": "报道称主要AI实验室近期限制密码分析，引发美国密码学界不满，被视为加密控制权之争的新一轮。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-          "publishedAt": "2026-12-22T15:00:00.000Z"
-        },
-        {
-          "id": "d6a857fefe9d",
-          "title": "微软CEO批评AI实验室制造安全危机",
-          "summary": "微软CEO纳德拉撰文批评AI实验室制造网络安全危机，并指其从自己造成的问题中获利。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-          "publishedAt": "2026-12-21T21:55:48.000Z"
-        },
-        {
-          "id": "9ac25fc99c04",
-          "title": "生物学家预感AI将带来变革",
-          "summary": "报道称Anthropic让Claude分析基因组数据，生成250多条科学猜想，生物学家因此预感AI将带来重大变革。",
-          "category": "研究",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-          "publishedAt": "2026-12-21T19:26:41.000Z"
         }
       ]
     }
