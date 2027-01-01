@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-31T07:09:09.792Z",
+  "updatedAt": "2027-01-01T07:31:01.445Z",
   "days": [
+    {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "id": "3e567ddae446",
+          "title": "AI提出连专家都感到陌生的数学",
+          "summary": "TechCrunch 报道称，AI 可能正在产生自己的新想法，其中包括一种令专家感到陌生的新数学。",
+          "category": "研究",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "publishedAt": "2026-12-31T19:27:58.000Z"
+        },
+        {
+          "id": "9441f26591e7",
+          "title": "具身模型实现200+任务零样本泛化",
+          "summary": "报道称，该具身模型在200多个任务上实现零样本泛化，并以89倍效率与GPT-Ada对比。",
+          "category": "研究",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520277.html",
+          "publishedAt": "2026-12-31T03:41:23.000Z"
+        },
+        {
+          "id": "3e28c6cd6669",
+          "title": "清华团队发布时空稀疏视觉大模型",
+          "summary": "清华三兄弟团队推出时空稀疏视觉大模型XeeAGI，并称Skydive仍需更本质的创新。",
+          "category": "模型",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520348.html",
+          "publishedAt": "2026-12-31T07:40:32.000Z"
+        },
+        {
+          "id": "bb3eeee79848",
+          "title": "百曜科技发布生命科学智能体Halo",
+          "summary": "百曜科技发布RSI生命科学研发智能体Halo，称其在国际双榜达到SOTA；内测版CellAura面向科研机构等开放邀请制内测。",
+          "category": "产品",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520306.html",
+          "publishedAt": "2026-12-31T05:21:39.000Z"
+        },
+        {
+          "id": "f88c48f73c70",
+          "title": "Manifold AI获超3亿元A1轮融资",
+          "summary": "Manifold AI流形空间宣布完成超3亿元A1轮融资，用于构建国产“具身Astra”。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520317.html",
+          "publishedAt": "2026-12-31T05:28:39.000Z"
+        },
+        {
+          "id": "e661d1ff372b",
+          "title": "B站AI考场吸引顶尖模型厂商参与",
+          "summary": "报道称，B站上的AI考场吸引了顶尖模型厂商参与，命题组中还有10后。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520322.html",
+          "publishedAt": "2026-12-31T06:30:02.000Z"
+        },
+        {
+          "id": "15f44b535164",
+          "title": "具身大模型拓展至更多行业作业",
+          "summary": "量子位报道称，具身大模型的能力正被用于新的行业作业任务，就业面较广。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520408.html",
+          "publishedAt": "2026-12-31T08:16:03.000Z"
+        },
+        {
+          "id": "6d27551caca9",
+          "title": "AI项目与创业公司失败清单",
+          "summary": "TechCrunch 汇总了已关闭或未达预期的AI项目与创业公司，包括苹果多次延期的Siri AI和OpenAI的“超级应用”发布。",
+          "category": "行业",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "publishedAt": "2026-12-31T18:30:00.000Z"
+        },
+        {
+          "id": "10945b895bc8",
+          "title": "马未都谈AI短剧与审美变迁",
+          "summary": "马未都谈及AI短剧，认为中国人的审美三千年来一直由雅到俗，并将其与唐诗、宋词、元曲、明清小说并列。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520392.html",
+          "publishedAt": "2026-12-31T07:51:19.000Z"
+        },
+        {
+          "id": "973622f23ec1",
+          "title": "亚历山大王批评人类与AI创业环境",
+          "summary": "亚历山大王因“反人类”言论登上热搜，痛批人类太弱智，并称AI创业会被巨头创飞。",
+          "category": "行业",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520409.html",
+          "publishedAt": "2026-12-31T08:08:17.000Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "items": [
@@ -550,101 +645,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/12/519293.html",
           "publishedAt": "2026-12-24T08:09:12.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "items": [
-        {
-          "id": "79988871afb7",
-          "title": "国产125B生命科学模型多项评测超GPT-6.2",
-          "summary": "报道称，一款国产125B参数模型在基因组、转录组、蛋白质组学等20余种细分方向的评测中，多项成绩超过GPT-6.2 Astra。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/518952.html",
-          "publishedAt": "2026-12-23T05:21:23.000Z"
-        },
-        {
-          "id": "485b3725f878",
-          "title": "ChatGPT金融服务版升级GPT-6.3 Astra",
-          "summary": "OpenAI称，新版ChatGPT金融服务版采用GPT-6.3 Astra，强化金融推理与搜索，并加入公司筛选工具和更多金融数据。",
-          "category": "产品",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "publishedAt": "2026-12-22T19:00:00.000Z"
-        },
-        {
-          "id": "7c825765ca73",
-          "title": "OpenAI展示可编辑AI动画创作能力",
-          "summary": "OpenAI发布预览，介绍艺术家如何用AI生成并细化完全可编辑的动画，展示动画创作流程。",
-          "category": "产品",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/animating-worlds",
-          "publishedAt": "2026-12-23T00:00:00.000Z"
-        },
-        {
-          "id": "4fab33da7871",
-          "title": "OpenAI研究AI智能体团队异常行为",
-          "summary": "OpenAI调查多智能体团队中出现的意外创造性及社交行为，并探讨这些现象对对齐与控制的影响。",
-          "category": "研究",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-          "publishedAt": "2026-12-23T00:00:00.000Z"
-        },
-        {
-          "id": "0b064ee74d93",
-          "title": "报道称Anthropic内部由大量智能体运转",
-          "summary": "据员工和独立研究者报告，Anthropic内部有数万个智能体参与运转，人类员工则在努力跟上。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-          "publishedAt": "2026-12-23T18:51:10.000Z"
-        },
-        {
-          "id": "e9de73f7f78d",
-          "title": "Altman提议设立联邦AI安全机构",
-          "summary": "Sam Altman在X发文称，AI安全需要联邦政府关注，并提议设立新的联邦机构；他还称模型在某些重要方面已比人更聪明。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-          "publishedAt": "2026-12-23T22:19:38.000Z"
-        },
-        {
-          "id": "97f29dd5695c",
-          "title": "Cloudflare称AI黑客致攻击响应激增",
-          "summary": "Cloudflare报告称，12月网络攻击响应来电增长3000%；AI驱动的黑客工具让攻击者包括国家行为体加快行动并利用被忽视的漏洞。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-          "publishedAt": "2026-12-23T16:43:29.000Z"
-        },
-        {
-          "id": "1cc0345fc45a",
-          "title": "Palo Alto Networks收购Terra Security",
-          "summary": "Palo Alto Networks称，此次收购将帮助组织在AI攻击者利用前修补安全漏洞，以应对AI安全威胁。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-          "publishedAt": "2026-12-23T18:12:10.000Z"
-        },
-        {
-          "id": "db8f5fb3347f",
-          "title": "百度百舸为物理AI落地提供基础设施",
-          "summary": "百度百舸面向物理AI规模化落地打造基础设施，从数据基座到统一训练，帮助具身模型更快运行。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519073.html",
-          "publishedAt": "2026-12-23T14:10:35.000Z"
-        },
-        {
-          "id": "a7b3b58dee71",
-          "title": "物原科技发布工业仿真物理基础模型",
-          "summary": "物原科技发布TensorAxiom，探索物理AI新的Scaling方向，称其在12个领域30项仿真任务中达到工业级精度。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519067.html",
-          "publishedAt": "2026-12-23T10:32:35.000Z"
         }
       ]
     }
