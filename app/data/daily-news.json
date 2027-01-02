@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2027-01-01T07:31:01.445Z",
+  "updatedAt": "2027-01-02T06:58:43.178Z",
   "days": [
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "id": "3e567ddae446",
+          "title": "AI提出连专家都感到陌生的新数学",
+          "summary": "报道称，AI 可能正在自行产生新想法，其中包括一种令专家感到陌生的新数学。",
+          "category": "研究",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "publishedAt": "2026-12-31T19:27:58.000Z"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "items": [
@@ -550,101 +564,6 @@
           "source": "量子位",
           "url": "https://www.qbitai.com/2026/12/519504.html",
           "publishedAt": "2026-12-26T01:41:15.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "items": [
-        {
-          "id": "bd04b8f812a4",
-          "title": "国产AI新药结构预测首选成功率达82%",
-          "summary": "报道称，国产AI在新药结构预测上取得突破，首选成功率达82%，并展示中国版“AI联合科学家”。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519324.html",
-          "publishedAt": "2026-12-24T09:46:28.000Z"
-        },
-        {
-          "id": "9cddf07a7ee1",
-          "title": "北大系团队开源科研Personal Agent Fili",
-          "summary": "北大系团队推出科研Personal Agent Fili，覆盖论文追踪到实验台，并开源RSI4S-Bench，实测科研Agent递归自我改进。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519301.html",
-          "publishedAt": "2026-12-24T09:07:01.000Z"
-        },
-        {
-          "id": "0428b21985f9",
-          "title": "范式智能开源端侧机器人规划模型Phai-E1",
-          "summary": "范式智能发布并开源4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划。",
-          "category": "模型",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519396.html",
-          "publishedAt": "2026-12-25T03:44:33.000Z"
-        },
-        {
-          "id": "ec9a6489eabe",
-          "title": "腾讯云AI网关新版整合模型、MCP与Agent",
-          "summary": "腾讯云AI网关新版本发布，将模型、MCP、Agent三大网关合一，云原生服务治理能力延伸至Agent时代。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519436.html",
-          "publishedAt": "2026-12-25T06:04:38.000Z"
-        },
-        {
-          "id": "e9de73f7f78d",
-          "title": "Altman提议设立新联邦机构监管AI安全",
-          "summary": "Sam Altman在X发文提议设立新的联邦机构，称AI安全需要联邦政府关注，并称模型在某些重要方面已比人更聪明。",
-          "category": "行业",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-          "publishedAt": "2026-12-23T22:19:38.000Z"
-        },
-        {
-          "id": "490f2373087c",
-          "title": "豆包输入法升级：支持中英混打与气声识别",
-          "summary": "豆包输入法升级，支持免跳转、中英混打和工位“气声”识别，报道称方言也能识别。",
-          "category": "产品",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519374.html",
-          "publishedAt": "2026-12-25T03:37:53.000Z"
-        },
-        {
-          "id": "ffc4db7543a2",
-          "title": "待办应用Things接入ChatGPT和Claude",
-          "summary": "待办应用Things现已支持ChatGPT和Claude，用户可让AI助手创建待办、整理项目并管理日程。",
-          "category": "产品",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-          "publishedAt": "2026-12-24T15:00:00.000Z"
-        },
-        {
-          "id": "1d41c523953f",
-          "title": "OpenAI曝光17个Agent自主办婚礼实验",
-          "summary": "报道称，OpenAI相关实验中17个Agent自主完成婚礼并“养娃”，包括写中文情书和办仙侠婚礼。",
-          "category": "研究",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519354.html",
-          "publishedAt": "2026-12-25T01:13:15.000Z"
-        },
-        {
-          "id": "aacc14d8104b",
-          "title": "AI让人类遭遇极端“未来冲击”",
-          "summary": "MIT科技评论称，AI正给人们带来极端未来冲击，并以Claude组织千人会议为例说明其影响。",
-          "category": "行业",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-          "publishedAt": "2026-12-24T10:00:00.000Z"
-        },
-        {
-          "id": "69a6d715fbac",
-          "title": "特斯拉Cybercab开启个人车主交付",
-          "summary": "报道称，特斯拉Cybercab开启个人车主交付，售价20万元一台，马斯克改写Robotaxi游戏规则。",
-          "category": "行业",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519293.html",
-          "publishedAt": "2026-12-24T08:09:12.000Z"
         }
       ]
     }
